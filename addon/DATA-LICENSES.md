@@ -1,0 +1,4 @@
+# Additional bundled datasets
+
+- Contains data from the **Norwegian Register for Scientific Journals, Series and Publishers** under the Norwegian Licence for Open Government Data (NLOD), distributed by the Norwegian Directorate for Higher Education and Skills (HK-dir). The plugin uses selected fields from the official export and indexes entries by title and ISSN. [Official export](https://kanalregister.hkdir.no/en/informasjonsartikler/download-current-list) · [NLOD 2.0](https://data.norge.no/nlod/en/2.0)
+- **OpenAccept Metadata**, OpenAccept contributors. The plugin selects the primary-track counts, normalizes conference aliases, and computes percentages for the bundled acceptance-rate index. The material derived from OpenAccept is provided under CC BY-SA 4.0. [Source snapshot](https://github.com/OpenAccept/openaccept-metadata/tree/e54206c8f83a9cdabbd1d2fbe90278d5b772c913) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)

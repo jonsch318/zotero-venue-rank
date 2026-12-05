@@ -1,0 +1,6762 @@
+{
+  "revision": "e54206c8f83a9cdabbd1d2fbe90278d5b772c913",
+  "venues": [
+    {
+      "acronym": "AAAI",
+      "name": "AAAI Conference on Artificial Intelligence",
+      "path": "ai/AAAI.json",
+      "years": [
+        {
+          "year": 2027,
+          "submitted": 42024,
+          "accepted": 5545
+        },
+        {
+          "year": 2026,
+          "submitted": 23680,
+          "accepted": 4167
+        },
+        {
+          "year": 2025,
+          "submitted": 12957,
+          "accepted": 3032
+        },
+        {
+          "year": 2024,
+          "submitted": 9862,
+          "accepted": 2342
+        },
+        {
+          "year": 2023,
+          "submitted": 8777,
+          "accepted": 1721
+        },
+        {
+          "year": 2022,
+          "submitted": 9020,
+          "accepted": 1349
+        },
+        {
+          "year": 2021,
+          "submitted": 7911,
+          "accepted": 1692
+        },
+        {
+          "year": 2020,
+          "submitted": 7737,
+          "accepted": 1591
+        },
+        {
+          "year": 2019,
+          "submitted": 7095,
+          "accepted": 1150
+        },
+        {
+          "year": 2018,
+          "submitted": 3800,
+          "accepted": 933
+        },
+        {
+          "year": 2017,
+          "submitted": 2590,
+          "accepted": 638
+        },
+        {
+          "year": 2016,
+          "submitted": 2132,
+          "accepted": 549
+        },
+        {
+          "year": 2015,
+          "submitted": 1991,
+          "accepted": 531
+        },
+        {
+          "year": 2014,
+          "submitted": 1406,
+          "accepted": 398
+        }
+      ]
+    },
+    {
+      "acronym": "ACL",
+      "name": "Annual Meeting of the Association for Computational Linguistics",
+      "path": "ai/ACL.json",
+      "years": [
+        {
+          "year": 2026,
+          "accepted": 2297,
+          "submitted": 12148
+        },
+        {
+          "year": 2025,
+          "accepted": 1699,
+          "submitted": 8360,
+          "source": "https://aclanthology.org/2025.acl-long.0.pdf"
+        },
+        {
+          "year": 2024,
+          "accepted": 943,
+          "submitted": 4407
+        },
+        {
+          "year": 2023,
+          "accepted": 1074,
+          "submitted": 4864
+        },
+        {
+          "year": 2022,
+          "accepted": 701,
+          "submitted": 3378
+        },
+        {
+          "year": 2021,
+          "accepted": 710,
+          "submitted": 3350
+        },
+        {
+          "year": 2020,
+          "accepted": 571,
+          "submitted": 2248
+        },
+        {
+          "year": 2019,
+          "accepted": 447,
+          "submitted": 1740
+        },
+        {
+          "year": 2018,
+          "accepted": 256,
+          "submitted": 1045
+        },
+        {
+          "year": 2017,
+          "accepted": 195,
+          "submitted": 751
+        },
+        {
+          "year": 2016,
+          "accepted": 231,
+          "submitted": 825
+        },
+        {
+          "year": 2015,
+          "accepted": 173,
+          "submitted": 692
+        },
+        {
+          "year": 2014,
+          "accepted": 146,
+          "submitted": 572
+        },
+        {
+          "year": 2013,
+          "accepted": 174,
+          "submitted": 664
+        }
+      ]
+    },
+    {
+      "acronym": "AISTATS",
+      "name": "International Conference on Artificial Intelligence and Statistics",
+      "path": "ai/AISTATS.json",
+      "years": [
+        {
+          "year": 2025,
+          "accepted": 583,
+          "submitted": 1861
+        },
+        {
+          "year": 2024,
+          "accepted": 546,
+          "submitted": 1980
+        },
+        {
+          "year": 2022,
+          "accepted": 493,
+          "submitted": 1685
+        },
+        {
+          "year": 2021,
+          "accepted": 455,
+          "submitted": 1527
+        },
+        {
+          "year": 2019,
+          "accepted": 360,
+          "submitted": 1111
+        },
+        {
+          "year": 2018,
+          "accepted": 214,
+          "submitted": 645
+        },
+        {
+          "year": 2017,
+          "accepted": 168,
+          "submitted": 530
+        },
+        {
+          "year": 2016,
+          "accepted": 165,
+          "submitted": 537
+        },
+        {
+          "year": 2015,
+          "accepted": 127,
+          "submitted": 442
+        },
+        {
+          "year": 2014,
+          "accepted": 120,
+          "submitted": 335
+        }
+      ]
+    },
+    {
+      "acronym": "COLING",
+      "name": "International Conference on Computational Linguistics",
+      "path": "ai/COLING.json",
+      "years": [
+        {
+          "year": 2025,
+          "accepted": 663,
+          "submitted": 2089
+        },
+        {
+          "year": 2024,
+          "accepted": 1556,
+          "submitted": 3471
+        },
+        {
+          "year": 2022,
+          "accepted": 522,
+          "submitted": 1563
+        },
+        {
+          "year": 2020,
+          "accepted": 622,
+          "submitted": 1862
+        },
+        {
+          "year": 2018,
+          "accepted": 332,
+          "submitted": 888
+        },
+        {
+          "year": 2016,
+          "accepted": 337,
+          "submitted": 1039
+        },
+        {
+          "year": 2014,
+          "accepted": 217,
+          "submitted": 705
+        },
+        {
+          "year": 2012,
+          "accepted": 311,
+          "submitted": 1152
+        }
+      ]
+    },
+    {
+      "acronym": "COLT",
+      "name": "Annual Conference on Computational Learning Theory",
+      "path": "ai/COLT.json",
+      "years": [
+        {
+          "year": 2026,
+          "accepted": 191,
+          "submitted": 657,
+          "source": "https://proceedings.mlr.press/v336/hanneke26a.html"
+        },
+        {
+          "year": 2025,
+          "accepted": 177,
+          "submitted": 556
+        },
+        {
+          "year": 2024,
+          "accepted": 160,
+          "submitted": 448
+        },
+        {
+          "year": 2023,
+          "accepted": 164,
+          "submitted": 474
+        },
+        {
+          "year": 2022,
+          "accepted": 155,
+          "submitted": 470
+        },
+        {
+          "year": 2021,
+          "accepted": 136,
+          "submitted": 387
+        },
+        {
+          "year": 2020,
+          "accepted": 120,
+          "submitted": 388
+        },
+        {
+          "year": 2019,
+          "accepted": 118,
+          "submitted": 393
+        },
+        {
+          "year": 2018,
+          "accepted": 91,
+          "submitted": 335
+        },
+        {
+          "year": 2017,
+          "accepted": 73,
+          "submitted": 228
+        },
+        {
+          "year": 2016,
+          "accepted": 63,
+          "submitted": 199
+        },
+        {
+          "year": 2015,
+          "accepted": 70,
+          "submitted": 180
+        },
+        {
+          "year": 2014,
+          "accepted": 52,
+          "submitted": 140
+        },
+        {
+          "year": 2013,
+          "accepted": 47,
+          "submitted": 98
+        }
+      ]
+    },
+    {
+      "acronym": "CVPR",
+      "name": "International Conference on Computer Vision and Pattern Recognition",
+      "path": "ai/CVPR.json",
+      "years": [
+        {
+          "year": 2026,
+          "accepted": 4071,
+          "submitted": 16092
+        },
+        {
+          "year": 2025,
+          "accepted": 2878,
+          "submitted": 13008
+        },
+        {
+          "year": 2024,
+          "accepted": 2719,
+          "submitted": 11532
+        },
+        {
+          "year": 2023,
+          "accepted": 2359,
+          "submitted": 9155
+        },
+        {
+          "year": 2022,
+          "accepted": 2064,
+          "submitted": 8161
+        },
+        {
+          "year": 2021,
+          "accepted": 1663,
+          "submitted": 7015
+        },
+        {
+          "year": 2020,
+          "accepted": 1470,
+          "submitted": 6656
+        },
+        {
+          "year": 2019,
+          "accepted": 1300,
+          "submitted": 5165
+        },
+        {
+          "year": 2018,
+          "accepted": 979,
+          "submitted": 3303
+        },
+        {
+          "year": 2017,
+          "accepted": 783,
+          "submitted": 2620
+        },
+        {
+          "year": 2016,
+          "accepted": 643,
+          "submitted": 1865
+        },
+        {
+          "year": 2015,
+          "accepted": 602,
+          "submitted": 1815
+        },
+        {
+          "year": 2014,
+          "accepted": 540,
+          "submitted": 1778
+        },
+        {
+          "year": 2013,
+          "accepted": 472,
+          "submitted": 1798
+        }
+      ]
+    },
+    {
+      "acronym": "EACL",
+      "name": "Conference of the European Chapter of the Association for Computational Linguistics",
+      "path": "ai/EACL.json",
+      "years": [
+        {
+          "year": 2024,
+          "accepted": 226,
+          "submitted": 1114,
+          "source": "https://aclanthology.org/2024.eacl-long.0.pdf"
+        },
+        {
+          "year": 2023,
+          "accepted": 281,
+          "submitted": 1166,
+          "source": "https://aclanthology.org/2023.eacl-main.0.pdf#page=8.07"
+        },
+        {
+          "year": 2021,
+          "accepted": 326,
+          "submitted": 1320
+        },
+        {
+          "year": 2017,
+          "accepted": 119,
+          "submitted": 441
+        },
+        {
+          "year": 2014,
+          "accepted": 78,
+          "submitted": 317
+        },
+        {
+          "year": 2012,
+          "accepted": 85,
+          "submitted": 326
+        }
+      ]
+    },
+    {
+      "acronym": "ECAI",
+      "name": "European Conference on Artificial Intelligence",
+      "path": "ai/ECAI.json",
+      "years": [
+        {
+          "year": 2026,
+          "accepted": 713,
+          "submitted": 5233,
+          "source": "https://s41.ax1x.com/2026/09/13/pneL5SU.png"
+        },
+        {
+          "year": 2025,
+          "accepted": 626,
+          "submitted": 2667
+        },
+        {
+          "year": 2024,
+          "accepted": 547,
+          "submitted": 2344
+        },
+        {
+          "year": 2023,
+          "accepted": 391,
+          "submitted": 1631
+        },
+        {
+          "year": 2022,
+          "accepted": 679,
+          "submitted": 4537
+        },
+        {
+          "year": 2020,
+          "accepted": 365,
+          "submitted": 1363
+        },
+        {
+          "year": 2018,
+          "accepted": 710,
+          "submitted": 3470
+        },
+        {
+          "year": 2016,
+          "accepted": 177,
+          "submitted": 656
+        },
+        {
+          "year": 2014,
+          "accepted": 158,
+          "submitted": 562
+        },
+        {
+          "year": 2012,
+          "accepted": 140,
+          "submitted": 492
+        }
+      ]
+    },
+    {
+      "acronym": "ECCV",
+      "name": "European Conference on Computer Vision",
+      "path": "ai/ECCV.json",
+      "years": [
+        {
+          "year": 2026,
+          "accepted": 2883,
+          "submitted": 10473
+        },
+        {
+          "year": 2024,
+          "accepted": 2387,
+          "submitted": 8585
+        },
+        {
+          "year": 2022,
+          "accepted": 1645,
+          "submitted": 5804
+        },
+        {
+          "year": 2020,
+          "accepted": 1360,
+          "submitted": 5150
+        },
+        {
+          "year": 2018,
+          "accepted": 776,
+          "submitted": 2439
+        },
+        {
+          "year": 2016,
+          "accepted": 415,
+          "submitted": 1561
+        },
+        {
+          "year": 2014,
+          "accepted": 363,
+          "submitted": 1444
+        }
+      ]
+    },
+    {
+      "acronym": "EMNLP",
+      "name": "Conference on Empirical Methods in Natural Language Processing",
+      "path": "ai/EMNLP.json",
+      "years": [
+        {
+          "year": 2026,
+          "accepted": 2705,
+          "submitted": 17661
+        },
+        {
+          "year": 2025,
+          "accepted": 1811,
+          "submitted": 8174
+        },
+        {
+          "year": 2024,
+          "accepted": 1271,
+          "submitted": 6105
+        },
+        {
+          "year": 2023,
+          "accepted": 1047,
+          "submitted": 4909
+        },
+        {
+          "year": 2022,
+          "accepted": 829,
+          "submitted": 4190
+        },
+        {
+          "year": 2021,
+          "accepted": 840,
+          "submitted": 3600
+        },
+        {
+          "year": 2020,
+          "accepted": 752,
+          "submitted": 3359
+        },
+        {
+          "year": 2019,
+          "accepted": 683,
+          "submitted": 2876
+        },
+        {
+          "year": 2018,
+          "accepted": 549,
+          "submitted": 2231
+        },
+        {
+          "year": 2017,
+          "accepted": 323,
+          "submitted": 1418
+        },
+        {
+          "year": 2016,
+          "accepted": 264,
+          "submitted": 1087
+        },
+        {
+          "year": 2015,
+          "accepted": 312,
+          "submitted": 1300
+        },
+        {
+          "year": 2014,
+          "accepted": 225,
+          "submitted": 790
+        },
+        {
+          "year": 2013,
+          "accepted": 205,
+          "submitted": 772
+        }
+      ]
+    },
+    {
+      "acronym": "ICCV",
+      "name": "International Conference on Computer Vision",
+      "path": "ai/ICCV.json",
+      "years": [
+        {
+          "year": 2025,
+          "accepted": 2698,
+          "submitted": 11239
+        },
+        {
+          "year": 2023,
+          "accepted": 2160,
+          "submitted": 8088
+        },
+        {
+          "year": 2021,
+          "accepted": 1617,
+          "submitted": 6236
+        },
+        {
+          "year": 2019,
+          "accepted": 1075,
+          "submitted": 4303
+        },
+        {
+          "year": 2017,
+          "accepted": 621,
+          "submitted": 2143
+        },
+        {
+          "year": 2015,
+          "accepted": 525,
+          "submitted": 1698
+        },
+        {
+          "year": 2013,
+          "accepted": 454,
+          "submitted": 1629
+        }
+      ]
+    },
+    {
+      "acronym": "ICLR",
+      "name": "International Conference on Learning Representations",
+      "path": "ai/ICLR.json",
+      "years": [
+        {
+          "year": 2026,
+          "accepted": 5339,
+          "submitted": 18949
+        },
+        {
+          "year": 2025,
+          "accepted": 3710,
+          "submitted": 11565
+        },
+        {
+          "year": 2024,
+          "accepted": 2250,
+          "submitted": 7304
+        },
+        {
+          "year": 2023,
+          "accepted": 1574,
+          "submitted": 4938
+        },
+        {
+          "year": 2022,
+          "accepted": 1095,
+          "submitted": 3391
+        },
+        {
+          "year": 2021,
+          "accepted": 860,
+          "submitted": 2997
+        },
+        {
+          "year": 2020,
+          "accepted": 687,
+          "submitted": 2594
+        },
+        {
+          "year": 2019,
+          "accepted": 500,
+          "submitted": 1591
+        },
+        {
+          "year": 2018,
+          "accepted": 314,
+          "submitted": 981
+        },
+        {
+          "year": 2017,
+          "accepted": 198,
+          "submitted": 507
+        },
+        {
+          "year": 2016,
+          "accepted": 80,
+          "submitted": 265
+        },
+        {
+          "year": 2015,
+          "accepted": 31,
+          "submitted": 143
+        },
+        {
+          "year": 2014,
+          "accepted": 35,
+          "submitted": 87
+        },
+        {
+          "year": 2013,
+          "accepted": 23,
+          "submitted": 67
+        }
+      ]
+    },
+    {
+      "acronym": "ICML",
+      "name": "International Conference on Machine Learning",
+      "path": "ai/ICML.json",
+      "years": [
+        {
+          "year": 2026,
+          "accepted": 6352,
+          "submitted": 23918
+        },
+        {
+          "year": 2025,
+          "accepted": 3260,
+          "submitted": 12107
+        },
+        {
+          "year": 2024,
+          "accepted": 2609,
+          "submitted": 9473
+        },
+        {
+          "year": 2023,
+          "accepted": 1827,
+          "submitted": 6538
+        },
+        {
+          "year": 2022,
+          "accepted": 1235,
+          "submitted": 5630
+        },
+        {
+          "year": 2021,
+          "accepted": 1184,
+          "submitted": 5513
+        },
+        {
+          "year": 2020,
+          "accepted": 1088,
+          "submitted": 4990
+        },
+        {
+          "year": 2019,
+          "accepted": 774,
+          "submitted": 3424
+        },
+        {
+          "year": 2018,
+          "accepted": 621,
+          "submitted": 2473
+        },
+        {
+          "year": 2017,
+          "accepted": 434,
+          "submitted": 1676
+        },
+        {
+          "year": 2016,
+          "accepted": 322,
+          "submitted": 1320
+        },
+        {
+          "year": 2015,
+          "accepted": 270,
+          "submitted": 1037
+        },
+        {
+          "year": 2014,
+          "accepted": 310,
+          "submitted": 1238
+        }
+      ]
+    },
+    {
+      "acronym": "ICRA",
+      "name": "IEEE International Conference on Robotics and Automation",
+      "path": "ai/ICRA.json",
+      "years": [
+        {
+          "year": 2025,
+          "accepted": 1606,
+          "submitted": 4153
+        },
+        {
+          "year": 2024,
+          "accepted": 1760,
+          "submitted": 3937
+        },
+        {
+          "year": 2023,
+          "accepted": 1345,
+          "submitted": 3125
+        },
+        {
+          "year": 2022,
+          "accepted": 1428,
+          "submitted": 3263
+        },
+        {
+          "year": 2021,
+          "accepted": 1690,
+          "submitted": 3877
+        },
+        {
+          "year": 2020,
+          "accepted": 1277,
+          "submitted": 2902
+        },
+        {
+          "year": 2019,
+          "accepted": 1317,
+          "submitted": 2916
+        },
+        {
+          "year": 2018,
+          "accepted": 1056,
+          "submitted": 2586
+        },
+        {
+          "year": 2017,
+          "accepted": 939,
+          "submitted": 2289
+        },
+        {
+          "year": 2016,
+          "accepted": 816,
+          "submitted": 2358
+        },
+        {
+          "year": 2015,
+          "accepted": 940,
+          "submitted": 2280
+        },
+        {
+          "year": 2014,
+          "accepted": 1015,
+          "submitted": 2090
+        },
+        {
+          "year": 2013,
+          "accepted": 870,
+          "submitted": 2270
+        }
+      ]
+    },
+    {
+      "acronym": "IJCAI",
+      "name": "International Joint Conference on Artificial Intelligence",
+      "path": "ai/IJCAI.json",
+      "years": [
+        {
+          "year": 2026,
+          "accepted": 713,
+          "submitted": 5233,
+          "source": "https://s41.ax1x.com/2026/09/13/pneL5SU.png"
+        },
+        {
+          "year": 2025,
+          "accepted": 1042,
+          "submitted": 5404
+        },
+        {
+          "year": 2024,
+          "accepted": 791,
+          "submitted": 5651
+        },
+        {
+          "year": 2023,
+          "accepted": 643,
+          "submitted": 4566
+        },
+        {
+          "year": 2022,
+          "accepted": 679,
+          "submitted": 4537
+        },
+        {
+          "year": 2021,
+          "accepted": 587,
+          "submitted": 4204
+        },
+        {
+          "year": 2020,
+          "accepted": 592,
+          "submitted": 4717
+        },
+        {
+          "year": 2019,
+          "accepted": 850,
+          "submitted": 4752
+        },
+        {
+          "year": 2018,
+          "accepted": 710,
+          "submitted": 3470
+        },
+        {
+          "year": 2017,
+          "accepted": 660,
+          "submitted": 2540
+        },
+        {
+          "year": 2016,
+          "accepted": 551,
+          "submitted": 2294
+        },
+        {
+          "year": 2015,
+          "accepted": 572,
+          "submitted": 1996
+        },
+        {
+          "year": 2013,
+          "accepted": 413,
+          "submitted": 1473
+        }
+      ]
+    },
+    {
+      "acronym": "NAACL",
+      "name": "Annual Conference of the North American Chapter of the Association for Computational Linguistics",
+      "path": "ai/NAACL.json",
+      "years": [
+        {
+          "year": 2025,
+          "accepted": 719,
+          "submitted": 3185,
+          "source": "https://aclanthology.org/2025.naacl-long.0.pdf"
+        },
+        {
+          "year": 2024,
+          "accepted": 565,
+          "submitted": 2434
+        },
+        {
+          "year": 2022,
+          "accepted": 442,
+          "submitted": 2103
+        },
+        {
+          "year": 2021,
+          "accepted": 477,
+          "submitted": 1797
+        },
+        {
+          "year": 2019,
+          "accepted": 423,
+          "submitted": 1733
+        },
+        {
+          "year": 2018,
+          "accepted": 331,
+          "submitted": 1089
+        },
+        {
+          "year": 2016,
+          "accepted": 182,
+          "submitted": 680
+        },
+        {
+          "year": 2015,
+          "accepted": 186,
+          "submitted": 714
+        },
+        {
+          "year": 2013,
+          "accepted": 146,
+          "submitted": 460
+        }
+      ]
+    },
+    {
+      "acronym": "NLPCC",
+      "name": "CCF International Conference on Natural Language Processing and Chinese Computing",
+      "path": "ai/NLPCC.json",
+      "years": [
+        {
+          "year": 2025,
+          "accepted": 152,
+          "submitted": 505,
+          "source": "https://link.springer.com/book/10.1007/978-981-95-3349-7"
+        },
+        {
+          "year": 2024,
+          "accepted": 161,
+          "submitted": 451
+        },
+        {
+          "year": 2023,
+          "accepted": 143,
+          "submitted": 478
+        },
+        {
+          "year": 2022,
+          "accepted": 83,
+          "submitted": 327
+        },
+        {
+          "year": 2021,
+          "accepted": 104,
+          "submitted": 446
+        },
+        {
+          "year": 2020,
+          "accepted": 70,
+          "submitted": 320
+        },
+        {
+          "year": 2019,
+          "accepted": 85,
+          "submitted": 492
+        },
+        {
+          "year": 2018,
+          "accepted": 55,
+          "submitted": 308
+        },
+        {
+          "year": 2017,
+          "accepted": 47,
+          "submitted": 252
+        }
+      ]
+    },
+    {
+      "acronym": "NeurIPS",
+      "name": "Conference on Neural Information Processing Systems",
+      "path": "ai/NeurIPS.json",
+      "years": [
+        {
+          "year": 2026,
+          "accepted": 7900,
+          "submitted": 30709
+        },
+        {
+          "year": 2025,
+          "accepted": 5290,
+          "submitted": 21575
+        },
+        {
+          "year": 2024,
+          "accepted": 4043,
+          "submitted": 15671
+        },
+        {
+          "year": 2023,
+          "accepted": 3218,
+          "submitted": 12343
+        },
+        {
+          "year": 2022,
+          "accepted": 2672,
+          "submitted": 10411
+        },
+        {
+          "year": 2021,
+          "accepted": 2334,
+          "submitted": 9122
+        },
+        {
+          "year": 2020,
+          "accepted": 1898,
+          "submitted": 9467
+        },
+        {
+          "year": 2019,
+          "accepted": 1428,
+          "submitted": 6743
+        },
+        {
+          "year": 2018,
+          "accepted": 1011,
+          "submitted": 4856
+        },
+        {
+          "year": 2017,
+          "accepted": 678,
+          "submitted": 3240
+        },
+        {
+          "year": 2016,
+          "accepted": 568,
+          "submitted": 2406
+        },
+        {
+          "year": 2015,
+          "accepted": 403,
+          "submitted": 1838
+        },
+        {
+          "year": 2014,
+          "accepted": 414,
+          "submitted": 1678
+        },
+        {
+          "year": 2013,
+          "accepted": 360,
+          "submitted": 1420
+        }
+      ]
+    },
+    {
+      "acronym": "UAI",
+      "name": "Conference on Uncertainty in Artificial Intelligence",
+      "path": "ai/UAI.json",
+      "years": [
+        {
+          "year": 2026,
+          "accepted": 332,
+          "submitted": 1087
+        },
+        {
+          "year": 2025,
+          "accepted": 230,
+          "submitted": 750
+        },
+        {
+          "year": 2024,
+          "accepted": 200,
+          "submitted": 715
+        },
+        {
+          "year": 2023,
+          "accepted": 243,
+          "submitted": 778
+        },
+        {
+          "year": 2022,
+          "accepted": 230,
+          "submitted": 712
+        },
+        {
+          "year": 2021,
+          "accepted": 205,
+          "submitted": 694
+        },
+        {
+          "year": 2020,
+          "accepted": 142,
+          "submitted": 515
+        },
+        {
+          "year": 2019,
+          "accepted": 118,
+          "submitted": 450
+        },
+        {
+          "year": 2018,
+          "accepted": 104,
+          "submitted": 337
+        },
+        {
+          "year": 2017,
+          "accepted": 87,
+          "submitted": 282
+        },
+        {
+          "year": 2016,
+          "accepted": 85,
+          "submitted": 275
+        },
+        {
+          "year": 2015,
+          "accepted": 99,
+          "submitted": 291
+        },
+        {
+          "year": 2014,
+          "accepted": 94,
+          "submitted": 292
+        },
+        {
+          "year": 2013,
+          "accepted": 73,
+          "submitted": 233
+        }
+      ]
+    },
+    {
+      "acronym": "CHI",
+      "name": "ACM Conference on Human Factors in Computing Systems",
+      "path": "chi/CHI.json",
+      "years": [
+        {
+          "year": 2025,
+          "accepted": 1249,
+          "submitted": 5020,
+          "source": "https://chi2025.acm.org/chi-2025-papers-track-post-pc-outcomes-report/"
+        },
+        {
+          "year": 2024,
+          "accepted": 1060,
+          "submitted": 4046,
+          "source": "https://chi2024.acm.org/2024/01/29/chi-2024-papers-track-post-pc-outcomes-report/"
+        },
+        {
+          "year": 2023,
+          "accepted": 879,
+          "submitted": 3182
+        },
+        {
+          "year": 2022,
+          "accepted": 637,
+          "submitted": 2579
+        },
+        {
+          "year": 2021,
+          "accepted": 747,
+          "submitted": 2845
+        },
+        {
+          "year": 2020,
+          "accepted": 760,
+          "submitted": 3126
+        },
+        {
+          "year": 2019,
+          "accepted": 703,
+          "submitted": 2958
+        },
+        {
+          "year": 2018,
+          "accepted": 666,
+          "submitted": 2592
+        },
+        {
+          "year": 2017,
+          "accepted": 600,
+          "submitted": 2400
+        },
+        {
+          "year": 2016,
+          "accepted": 565,
+          "submitted": 2435
+        },
+        {
+          "year": 2015,
+          "accepted": 379,
+          "submitted": 1520
+        }
+      ]
+    },
+    {
+      "acronym": "CSCW",
+      "name": "ACM Conference on Computer-Supported Cooperative Work and Social Computing",
+      "path": "chi/CSCW.json",
+      "years": [
+        {
+          "year": 2019,
+          "accepted": 205,
+          "submitted": 658,
+          "source": "https://dl.acm.org/doi/10.1145/3359125"
+        },
+        {
+          "year": 2018,
+          "accepted": 184,
+          "submitted": 722,
+          "source": "https://dl.acm.org/doi/10.1145/32742856"
+        },
+        {
+          "year": 2017,
+          "accepted": 183,
+          "submitted": 530
+        },
+        {
+          "year": 2016,
+          "accepted": 142,
+          "submitted": 571
+        },
+        {
+          "year": 2015,
+          "accepted": 165,
+          "submitted": 575
+        },
+        {
+          "year": 2014,
+          "accepted": 134,
+          "submitted": 497
+        },
+        {
+          "year": 2013,
+          "accepted": 139,
+          "submitted": 390
+        }
+      ]
+    },
+    {
+      "acronym": "ICWSM",
+      "name": "International AAAI Conference on Web and Social Media",
+      "path": "chi/ICWSM.json",
+      "years": [
+        {
+          "year": 2020,
+          "accepted": 72,
+          "submitted": 295
+        },
+        {
+          "year": 2019,
+          "accepted": 51,
+          "submitted": 238
+        },
+        {
+          "year": 2018,
+          "accepted": 78,
+          "submitted": 295
+        },
+        {
+          "year": 2017,
+          "accepted": 50,
+          "submitted": 372
+        },
+        {
+          "year": 2016,
+          "accepted": 52,
+          "submitted": 306
+        },
+        {
+          "year": 2015,
+          "accepted": 64,
+          "submitted": 343
+        },
+        {
+          "year": 2014,
+          "accepted": 64,
+          "submitted": 279
+        },
+        {
+          "year": 2013,
+          "accepted": 72,
+          "submitted": 349
+        }
+      ]
+    },
+    {
+      "acronym": "UIST",
+      "name": "ACM Symposium on User Interface Software and Technology",
+      "path": "chi/UIST.json",
+      "years": [
+        {
+          "year": 2025,
+          "accepted": 210,
+          "submitted": 945,
+          "source": "https://uist.acm.org/2025/papers/"
+        },
+        {
+          "year": 2024,
+          "accepted": 146,
+          "submitted": 608,
+          "source": "https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3654777"
+        },
+        {
+          "year": 2023,
+          "accepted": 121,
+          "submitted": 483
+        },
+        {
+          "year": 2022,
+          "accepted": 98,
+          "submitted": 372
+        },
+        {
+          "year": 2021,
+          "accepted": 95,
+          "submitted": 367
+        },
+        {
+          "year": 2020,
+          "accepted": 97,
+          "submitted": 450
+        },
+        {
+          "year": 2019,
+          "accepted": 93,
+          "submitted": 382
+        },
+        {
+          "year": 2018,
+          "accepted": 80,
+          "submitted": 375
+        },
+        {
+          "year": 2017,
+          "accepted": 73,
+          "submitted": 324
+        },
+        {
+          "year": 2016,
+          "accepted": 79,
+          "submitted": 384
+        },
+        {
+          "year": 2015,
+          "accepted": 70,
+          "submitted": 297
+        },
+        {
+          "year": 2014,
+          "accepted": 74,
+          "submitted": 333
+        },
+        {
+          "year": 2013,
+          "accepted": 62,
+          "submitted": 317
+        }
+      ]
+    },
+    {
+      "acronym": "UbiComp",
+      "name": "ACM International Joint Conference on Pervasive and Ubiquitous Computing",
+      "path": "chi/UbiComp.json",
+      "years": [
+        {
+          "year": 2020,
+          "accepted": 121,
+          "submitted": 600
+        },
+        {
+          "year": 2019,
+          "accepted": 176,
+          "submitted": 700
+        },
+        {
+          "year": 2018,
+          "accepted": 207,
+          "submitted": 757
+        },
+        {
+          "year": 2017,
+          "accepted": 120,
+          "submitted": 568
+        },
+        {
+          "year": 2016,
+          "accepted": 100,
+          "submitted": 389
+        },
+        {
+          "year": 2015,
+          "accepted": 101,
+          "submitted": 394
+        },
+        {
+          "year": 2014,
+          "accepted": 71,
+          "submitted": 454
+        },
+        {
+          "year": 2013,
+          "accepted": 92,
+          "submitted": 394
+        }
+      ]
+    },
+    {
+      "acronym": "CIKM",
+      "name": "ACM International Conference on Information and Knowledge Management",
+      "path": "dm/CIKM.json",
+      "years": [
+        {
+          "year": 2026,
+          "accepted": 596,
+          "submitted": 2249,
+          "source": "https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3799682"
+        },
+        {
+          "year": 2025,
+          "accepted": 443,
+          "submitted": 1627
+        },
+        {
+          "year": 2024,
+          "accepted": 347,
+          "submitted": 1496
+        },
+        {
+          "year": 2023,
+          "accepted": 354,
+          "submitted": 1472
+        },
+        {
+          "year": 2022,
+          "accepted": 274,
+          "submitted": 1175
+        },
+        {
+          "year": 2021,
+          "accepted": 271,
+          "submitted": 1251
+        },
+        {
+          "year": 2020,
+          "accepted": 274,
+          "submitted": 1175
+        },
+        {
+          "year": 2019,
+          "accepted": 202,
+          "submitted": 1031
+        },
+        {
+          "year": 2018,
+          "accepted": 147,
+          "submitted": 826
+        },
+        {
+          "year": 2017,
+          "accepted": 171,
+          "submitted": 855
+        },
+        {
+          "year": 2016,
+          "accepted": 160,
+          "submitted": 701
+        },
+        {
+          "year": 2015,
+          "accepted": 165,
+          "submitted": 646
+        }
+      ]
+    },
+    {
+      "acronym": "ECIR",
+      "name": "European Conference on Information Retrieval",
+      "path": "dm/ECIR.json",
+      "years": [
+        {
+          "year": 2025,
+          "accepted": 52,
+          "submitted": 226,
+          "source": "https://link.springer.com/book/10.1007/978-3-031-88708-6"
+        },
+        {
+          "year": 2024,
+          "accepted": 57,
+          "submitted": 230
+        },
+        {
+          "year": 2023,
+          "accepted": 57,
+          "submitted": 224
+        },
+        {
+          "year": 2022,
+          "accepted": 35,
+          "submitted": 175
+        },
+        {
+          "year": 2021,
+          "accepted": 50,
+          "submitted": 208
+        },
+        {
+          "year": 2020,
+          "accepted": 55,
+          "submitted": 212
+        },
+        {
+          "year": 2019,
+          "accepted": 39,
+          "submitted": 170
+        },
+        {
+          "year": 2018,
+          "accepted": 39,
+          "submitted": 171
+        },
+        {
+          "year": 2017,
+          "accepted": 36,
+          "submitted": 135
+        },
+        {
+          "year": 2016,
+          "accepted": 50,
+          "submitted": 201
+        },
+        {
+          "year": 2015,
+          "accepted": 44,
+          "submitted": 190
+        },
+        {
+          "year": 2014,
+          "accepted": 33,
+          "submitted": 142
+        },
+        {
+          "year": 2013,
+          "accepted": 55,
+          "submitted": 191
+        }
+      ]
+    },
+    {
+      "acronym": "ICDE",
+      "name": "IEEE International Conference on Data Engineering",
+      "path": "dm/ICDE.json",
+      "years": [
+        {
+          "year": 2026,
+          "accepted": 261,
+          "submitted": 1175,
+          "source": "https://ieeexplore.ieee.org/document/11629544"
+        },
+        {
+          "year": 2025,
+          "accepted": 300,
+          "submitted": 1518
+        },
+        {
+          "year": 2024,
+          "accepted": 376,
+          "submitted": 1481
+        },
+        {
+          "year": 2023,
+          "accepted": 229,
+          "submitted": 748
+        },
+        {
+          "year": 2022,
+          "accepted": 211,
+          "submitted": 780
+        },
+        {
+          "year": 2021,
+          "accepted": 151,
+          "submitted": 549
+        },
+        {
+          "year": 2020,
+          "accepted": 129,
+          "submitted": 568
+        },
+        {
+          "year": 2019,
+          "accepted": 129,
+          "submitted": 568
+        },
+        {
+          "year": 2018,
+          "accepted": 98,
+          "submitted": 424
+        },
+        {
+          "year": 2017,
+          "accepted": 63,
+          "submitted": 356
+        },
+        {
+          "year": 2016,
+          "accepted": 99,
+          "submitted": 395
+        },
+        {
+          "year": 2015,
+          "accepted": 103,
+          "submitted": 409
+        },
+        {
+          "year": 2014,
+          "accepted": 89,
+          "submitted": 446
+        },
+        {
+          "year": 2013,
+          "accepted": 95,
+          "submitted": 443
+        }
+      ]
+    },
+    {
+      "acronym": "ICDM",
+      "name": "IEEE International Conference on Data Mining",
+      "path": "dm/ICDM.json",
+      "years": [
+        {
+          "year": 2025,
+          "accepted": 106,
+          "submitted": 785
+        },
+        {
+          "year": 2024,
+          "accepted": 67,
+          "submitted": 604
+        },
+        {
+          "year": 2023,
+          "accepted": 93,
+          "submitted": 1003
+        },
+        {
+          "year": 2022,
+          "accepted": 85,
+          "submitted": 870
+        },
+        {
+          "year": 2021,
+          "accepted": 98,
+          "submitted": 990
+        },
+        {
+          "year": 2020,
+          "accepted": 91,
+          "submitted": 930
+        },
+        {
+          "year": 2019,
+          "accepted": 95,
+          "submitted": 1046
+        },
+        {
+          "year": 2018,
+          "accepted": 84,
+          "submitted": 948
+        },
+        {
+          "year": 2017,
+          "accepted": 72,
+          "submitted": 778
+        },
+        {
+          "year": 2016,
+          "accepted": 78,
+          "submitted": 904
+        },
+        {
+          "year": 2015,
+          "accepted": 68,
+          "submitted": 807
+        },
+        {
+          "year": 2014,
+          "accepted": 71,
+          "submitted": 727
+        },
+        {
+          "year": 2013,
+          "accepted": 94,
+          "submitted": 809
+        }
+      ]
+    },
+    {
+      "acronym": "KDD",
+      "name": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining",
+      "path": "dm/KDD.json",
+      "years": [
+        {
+          "year": 2025,
+          "accepted": 552,
+          "submitted": 2955
+        },
+        {
+          "year": 2024,
+          "accepted": 411,
+          "submitted": 2046
+        },
+        {
+          "year": 2023,
+          "accepted": 313,
+          "submitted": 1416
+        },
+        {
+          "year": 2022,
+          "accepted": 254,
+          "submitted": 1659
+        },
+        {
+          "year": 2021,
+          "accepted": 239,
+          "submitted": 1541
+        },
+        {
+          "year": 2020,
+          "accepted": 217,
+          "submitted": 1279
+        },
+        {
+          "year": 2019,
+          "accepted": 174,
+          "submitted": 1179
+        },
+        {
+          "year": 2018,
+          "accepted": 181,
+          "submitted": 983
+        },
+        {
+          "year": 2017,
+          "accepted": 130,
+          "submitted": 748
+        },
+        {
+          "year": 2016,
+          "accepted": 142,
+          "submitted": 784
+        },
+        {
+          "year": 2015,
+          "accepted": 160,
+          "submitted": 819
+        },
+        {
+          "year": 2014,
+          "accepted": 151,
+          "submitted": 1036
+        },
+        {
+          "year": 2013,
+          "accepted": 125,
+          "submitted": 726
+        }
+      ]
+    },
+    {
+      "acronym": "PODS",
+      "name": "Symposium on Principles of Database Systems",
+      "path": "dm/PODS.json",
+      "years": [
+        {
+          "year": 2026,
+          "accepted": 41,
+          "submitted": 121
+        },
+        {
+          "year": 2025,
+          "accepted": 45,
+          "submitted": 127
+        },
+        {
+          "year": 2024,
+          "accepted": 39,
+          "submitted": 110
+        },
+        {
+          "year": 2023,
+          "accepted": 29,
+          "submitted": 85
+        },
+        {
+          "year": 2022,
+          "accepted": 33,
+          "submitted": 95
+        },
+        {
+          "year": 2021,
+          "accepted": 26,
+          "submitted": 79
+        },
+        {
+          "year": 2020,
+          "accepted": 26,
+          "submitted": 70
+        },
+        {
+          "year": 2019,
+          "accepted": 29,
+          "submitted": 87
+        },
+        {
+          "year": 2018,
+          "accepted": 29,
+          "submitted": 83
+        },
+        {
+          "year": 2017,
+          "accepted": 29,
+          "submitted": 101
+        },
+        {
+          "year": 2016,
+          "accepted": 31,
+          "submitted": 94
+        },
+        {
+          "year": 2015,
+          "accepted": 25,
+          "submitted": 80
+        },
+        {
+          "year": 2014,
+          "accepted": 22,
+          "submitted": 67
+        },
+        {
+          "year": 2013,
+          "accepted": 24,
+          "submitted": 97
+        }
+      ]
+    },
+    {
+      "acronym": "RecSys",
+      "name": "ACM Conference on Recommender Systems",
+      "path": "dm/RecSys.json",
+      "years": [
+        {
+          "year": 2026,
+          "accepted": 65,
+          "submitted": 361
+        },
+        {
+          "year": 2025,
+          "accepted": 49,
+          "submitted": 260
+        },
+        {
+          "year": 2024,
+          "accepted": 58,
+          "submitted": 266
+        },
+        {
+          "year": 2023,
+          "accepted": 47,
+          "submitted": 269
+        },
+        {
+          "year": 2022,
+          "accepted": 39,
+          "submitted": 231
+        },
+        {
+          "year": 2021,
+          "accepted": 49,
+          "submitted": 267
+        },
+        {
+          "year": 2020,
+          "accepted": 39,
+          "submitted": 218
+        },
+        {
+          "year": 2019,
+          "accepted": 36,
+          "submitted": 189
+        },
+        {
+          "year": 2018,
+          "accepted": 32,
+          "submitted": 181
+        },
+        {
+          "year": 2017,
+          "accepted": 26,
+          "submitted": 125
+        },
+        {
+          "year": 2016,
+          "accepted": 29,
+          "submitted": 159
+        },
+        {
+          "year": 2015,
+          "accepted": 28,
+          "submitted": 131
+        },
+        {
+          "year": 2014,
+          "accepted": 35,
+          "submitted": 152
+        },
+        {
+          "year": 2013,
+          "accepted": 32,
+          "submitted": 136
+        }
+      ]
+    },
+    {
+      "acronym": "SDM",
+      "name": "SIAM International Conference on Data Mining",
+      "path": "dm/SDM.json",
+      "years": [
+        {
+          "year": 2024,
+          "accepted": 98,
+          "submitted": 335
+        },
+        {
+          "year": 2023,
+          "accepted": 105,
+          "submitted": 420
+        },
+        {
+          "year": 2022,
+          "accepted": 83,
+          "submitted": 298
+        },
+        {
+          "year": 2021,
+          "accepted": 85,
+          "submitted": 400
+        },
+        {
+          "year": 2018,
+          "accepted": 86,
+          "submitted": 374
+        },
+        {
+          "year": 2017,
+          "accepted": 93,
+          "submitted": 358
+        },
+        {
+          "year": 2016,
+          "accepted": 96,
+          "submitted": 380
+        },
+        {
+          "year": 2015,
+          "accepted": 108,
+          "submitted": 491
+        }
+      ]
+    },
+    {
+      "acronym": "SIGIR",
+      "name": "International ACM SIGIR Conference on Research and Development in Information Retrieval",
+      "path": "dm/SIGIR.json",
+      "years": [
+        {
+          "year": 2026,
+          "accepted": 234,
+          "submitted": 1271
+        },
+        {
+          "year": 2025,
+          "accepted": 239,
+          "submitted": 1071
+        },
+        {
+          "year": 2024,
+          "accepted": 160,
+          "submitted": 791
+        },
+        {
+          "year": 2023,
+          "accepted": 165,
+          "submitted": 822
+        },
+        {
+          "year": 2022,
+          "accepted": 161,
+          "submitted": 793
+        },
+        {
+          "year": 2021,
+          "accepted": 151,
+          "submitted": 720
+        },
+        {
+          "year": 2020,
+          "accepted": 147,
+          "submitted": 555
+        },
+        {
+          "year": 2019,
+          "accepted": 84,
+          "submitted": 426
+        },
+        {
+          "year": 2018,
+          "accepted": 86,
+          "submitted": 409
+        },
+        {
+          "year": 2017,
+          "accepted": 78,
+          "submitted": 372
+        },
+        {
+          "year": 2016,
+          "accepted": 62,
+          "submitted": 341
+        },
+        {
+          "year": 2015,
+          "accepted": 70,
+          "submitted": 351
+        },
+        {
+          "year": 2014,
+          "accepted": 82,
+          "submitted": 387
+        },
+        {
+          "year": 2013,
+          "accepted": 73,
+          "submitted": 366
+        }
+      ]
+    },
+    {
+      "acronym": "SIGMOD",
+      "name": "ACM SIGMOD/PODS International Conference on Management of Data ",
+      "path": "dm/SIGMOD.json",
+      "years": [
+        {
+          "year": 2025,
+          "accepted": 250,
+          "submitted": 1008,
+          "source": "https://dl.acm.org/doi/pdf/10.1145/3725255"
+        },
+        {
+          "year": 2024,
+          "accepted": 213,
+          "submitted": 768
+        },
+        {
+          "year": 2023,
+          "accepted": 186,
+          "submitted": 660
+        },
+        {
+          "year": 2022,
+          "accepted": 151,
+          "submitted": 514
+        },
+        {
+          "year": 2021,
+          "accepted": 188,
+          "submitted": 450
+        },
+        {
+          "year": 2020,
+          "accepted": 123,
+          "submitted": 458
+        },
+        {
+          "year": 2019,
+          "accepted": 88,
+          "submitted": 418
+        },
+        {
+          "year": 2018,
+          "accepted": 90,
+          "submitted": 458
+        },
+        {
+          "year": 2017,
+          "accepted": 96,
+          "submitted": 489
+        },
+        {
+          "year": 2016,
+          "accepted": 116,
+          "submitted": 569
+        },
+        {
+          "year": 2015,
+          "accepted": 106,
+          "submitted": 413
+        },
+        {
+          "year": 2014,
+          "accepted": 107,
+          "submitted": 421
+        },
+        {
+          "year": 2013,
+          "accepted": 76,
+          "submitted": 372
+        }
+      ]
+    },
+    {
+      "acronym": "VLDB",
+      "name": "International Conference on Very Large Data Bases",
+      "path": "dm/VLDB.json",
+      "years": [
+        {
+          "year": 2015,
+          "accepted": 151,
+          "submitted": 710
+        },
+        {
+          "year": 2013,
+          "accepted": 127,
+          "submitted": 559
+        }
+      ]
+    },
+    {
+      "acronym": "WSDM",
+      "name": "ACM International Conference on Web Search and Data Mining",
+      "path": "dm/WSDM.json",
+      "years": [
+        {
+          "year": 2026,
+          "accepted": 100,
+          "submitted": 613
+        },
+        {
+          "year": 2025,
+          "accepted": 106,
+          "submitted": 613
+        },
+        {
+          "year": 2024,
+          "accepted": 109,
+          "submitted": 615
+        },
+        {
+          "year": 2023,
+          "accepted": 123,
+          "submitted": 690
+        },
+        {
+          "year": 2022,
+          "accepted": 80,
+          "submitted": 505
+        },
+        {
+          "year": 2021,
+          "accepted": 112,
+          "submitted": 603
+        },
+        {
+          "year": 2020,
+          "accepted": 91,
+          "submitted": 615
+        },
+        {
+          "year": 2019,
+          "accepted": 84,
+          "submitted": 511
+        },
+        {
+          "year": 2018,
+          "accepted": 84,
+          "submitted": 514
+        },
+        {
+          "year": 2017,
+          "accepted": 80,
+          "submitted": 505
+        },
+        {
+          "year": 2016,
+          "accepted": 67,
+          "submitted": 368
+        },
+        {
+          "year": 2015,
+          "accepted": 39,
+          "submitted": 238
+        },
+        {
+          "year": 2014,
+          "accepted": 64,
+          "submitted": 355
+        }
+      ]
+    },
+    {
+      "acronym": "ACM MM",
+      "name": "ACM International Conference on Multimedia",
+      "path": "gm/ACM MM.json",
+      "years": [
+        {
+          "year": 2026,
+          "accepted": 1703,
+          "submitted": 7103
+        },
+        {
+          "year": 2025,
+          "accepted": 1250,
+          "submitted": 5330
+        },
+        {
+          "year": 2024,
+          "accepted": 1150,
+          "submitted": 4385
+        },
+        {
+          "year": 2023,
+          "accepted": 902,
+          "submitted": 3072
+        },
+        {
+          "year": 2022,
+          "accepted": 691,
+          "submitted": 2472
+        },
+        {
+          "year": 2021,
+          "accepted": 542,
+          "submitted": 1942
+        },
+        {
+          "year": 2020,
+          "accepted": 474,
+          "submitted": 1698
+        },
+        {
+          "year": 2019,
+          "accepted": 252,
+          "submitted": 936
+        },
+        {
+          "year": 2018,
+          "accepted": 209,
+          "submitted": 757
+        },
+        {
+          "year": 2017,
+          "accepted": 189,
+          "submitted": 684
+        },
+        {
+          "year": 2016,
+          "accepted": 52,
+          "submitted": 237
+        },
+        {
+          "year": 2015,
+          "accepted": 56,
+          "submitted": 252
+        },
+        {
+          "year": 2014,
+          "accepted": 55,
+          "submitted": 286
+        },
+        {
+          "year": 2013,
+          "accepted": 47,
+          "submitted": 235
+        }
+      ]
+    },
+    {
+      "acronym": "Eurographics",
+      "name": "Annual Conference of the European Association for Computer Graphics",
+      "path": "gm/Eurographics.json",
+      "years": [
+        {
+          "year": 2025,
+          "accepted": 75,
+          "submitted": 205
+        },
+        {
+          "year": 2024,
+          "accepted": 53,
+          "submitted": 161
+        },
+        {
+          "year": 2023,
+          "accepted": 34,
+          "submitted": 111
+        },
+        {
+          "year": 2022,
+          "accepted": 40,
+          "submitted": 119
+        },
+        {
+          "year": 2021,
+          "accepted": 47,
+          "submitted": 129
+        },
+        {
+          "year": 2016,
+          "accepted": 48,
+          "submitted": 161
+        },
+        {
+          "year": 2015,
+          "accepted": 55,
+          "submitted": 207
+        }
+      ]
+    },
+    {
+      "acronym": "I3D",
+      "name": "ACM SIGGRAPH Symposium on Interactive 3D Graphics and Games",
+      "path": "gm/I3D.json",
+      "years": [
+        {
+          "year": 2025,
+          "accepted": 20,
+          "submitted": 57
+        },
+        {
+          "year": 2024,
+          "accepted": 22,
+          "submitted": 47
+        },
+        {
+          "year": 2023,
+          "accepted": 16,
+          "submitted": 39
+        },
+        {
+          "year": 2022,
+          "accepted": 16,
+          "submitted": 34
+        },
+        {
+          "year": 2021,
+          "accepted": 16,
+          "submitted": 34
+        },
+        {
+          "year": 2020,
+          "accepted": 26,
+          "submitted": 60
+        },
+        {
+          "year": 2019,
+          "accepted": 24,
+          "submitted": 49
+        },
+        {
+          "year": 2018,
+          "accepted": 36,
+          "submitted": 70
+        },
+        {
+          "year": 2017,
+          "accepted": 16,
+          "submitted": 45
+        },
+        {
+          "year": 2016,
+          "accepted": 20,
+          "submitted": 48
+        },
+        {
+          "year": 2015,
+          "accepted": 15,
+          "submitted": 39
+        },
+        {
+          "year": 2014,
+          "accepted": 19,
+          "submitted": 47
+        },
+        {
+          "year": 2013,
+          "accepted": 20,
+          "submitted": 68
+        }
+      ]
+    },
+    {
+      "acronym": "ICASSP",
+      "name": "IEEE International Conference on Acoustics, Speech and Signal Processing",
+      "path": "gm/ICASSP.json",
+      "years": [
+        {
+          "year": 2025,
+          "accepted": 3145,
+          "submitted": 6947
+        },
+        {
+          "year": 2024,
+          "accepted": 2812,
+          "submitted": 5796
+        },
+        {
+          "year": 2023,
+          "accepted": 2765,
+          "submitted": 6127
+        },
+        {
+          "year": 2022,
+          "accepted": 1785,
+          "submitted": 3967
+        },
+        {
+          "year": 2021,
+          "accepted": 1734,
+          "submitted": 3610
+        },
+        {
+          "year": 2019,
+          "accepted": 1774,
+          "submitted": 3815
+        },
+        {
+          "year": 2018,
+          "accepted": 1406,
+          "submitted": 2829
+        },
+        {
+          "year": 2017,
+          "accepted": 1220,
+          "submitted": 2518
+        },
+        {
+          "year": 2016,
+          "accepted": 1265,
+          "submitted": 2682
+        },
+        {
+          "year": 2015,
+          "accepted": 1207,
+          "submitted": 2322
+        },
+        {
+          "year": 2014,
+          "accepted": 1709,
+          "submitted": 3500
+        }
+      ]
+    },
+    {
+      "acronym": "ICME",
+      "name": "IEEE International Conference on Multimedia and Expo",
+      "path": "gm/ICME.json",
+      "years": [
+        {
+          "year": 2025,
+          "accepted": 1022,
+          "submitted": 3737
+        },
+        {
+          "year": 2024,
+          "accepted": 666,
+          "submitted": 2049
+        },
+        {
+          "year": 2023,
+          "accepted": 488,
+          "submitted": 1274
+        },
+        {
+          "year": 2022,
+          "accepted": 381,
+          "submitted": 1285
+        },
+        {
+          "year": 2021,
+          "accepted": 397,
+          "submitted": 1300
+        },
+        {
+          "year": 2020,
+          "accepted": 241,
+          "submitted": 834
+        },
+        {
+          "year": 2019,
+          "accepted": 313,
+          "submitted": 1002
+        },
+        {
+          "year": 2018,
+          "accepted": 173,
+          "submitted": 582
+        },
+        {
+          "year": 2017,
+          "accepted": 313,
+          "submitted": 1002
+        },
+        {
+          "year": 2014,
+          "accepted": 212,
+          "submitted": 716
+        },
+        {
+          "year": 2013,
+          "accepted": 186,
+          "submitted": 622
+        }
+      ]
+    },
+    {
+      "acronym": "ICMR",
+      "name": "ACM International Conference on Multimedia Retrieval",
+      "path": "gm/ICMR.json",
+      "years": [
+        {
+          "year": 2026,
+          "accepted": 277,
+          "submitted": 788,
+          "source": "https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3805622#page=4.11"
+        },
+        {
+          "year": 2025,
+          "accepted": 211,
+          "submitted": 515,
+          "source": "https://dl.acm.org/doi/proceedings/10.1145/3731715"
+        },
+        {
+          "year": 2024,
+          "accepted": 117,
+          "submitted": 281
+        },
+        {
+          "year": 2023,
+          "accepted": 57,
+          "submitted": 175
+        },
+        {
+          "year": 2022,
+          "accepted": 54,
+          "submitted": 157
+        },
+        {
+          "year": 2021,
+          "accepted": 48,
+          "submitted": 134
+        },
+        {
+          "year": 2020,
+          "accepted": 33,
+          "submitted": 78
+        },
+        {
+          "year": 2019,
+          "accepted": 26,
+          "submitted": 83
+        },
+        {
+          "year": 2018,
+          "accepted": 44,
+          "submitted": 136
+        },
+        {
+          "year": 2017,
+          "accepted": 33,
+          "submitted": 95
+        },
+        {
+          "year": 2016,
+          "accepted": 20,
+          "submitted": 120
+        },
+        {
+          "year": 2015,
+          "accepted": 48,
+          "submitted": 127
+        },
+        {
+          "year": 2014,
+          "accepted": 42,
+          "submitted": 111
+        },
+        {
+          "year": 2013,
+          "accepted": 32,
+          "submitted": 96
+        }
+      ]
+    },
+    {
+      "acronym": "MMSys",
+      "name": "ACM Multimedia Systems Conference",
+      "path": "gm/MMSys.json",
+      "years": [
+        {
+          "year": 2026,
+          "submitted": 94,
+          "accepted": 24,
+          "source": "https://acmmmsys.org/"
+        },
+        {
+          "year": 2025,
+          "submitted": 79,
+          "accepted": 19,
+          "source": "https://acmmmsys.org/"
+        },
+        {
+          "year": 2024,
+          "submitted": 56,
+          "accepted": 22,
+          "source": "https://acmmmsys.org/"
+        },
+        {
+          "year": 2023,
+          "submitted": 112,
+          "accepted": 27,
+          "source": "https://acmmmsys.org/"
+        },
+        {
+          "year": 2022,
+          "submitted": 46,
+          "accepted": 16,
+          "source": "https://acmmmsys.org/"
+        },
+        {
+          "year": 2021,
+          "submitted": 55,
+          "accepted": 18,
+          "source": "https://acmmmsys.org/"
+        },
+        {
+          "year": 2020,
+          "submitted": 55,
+          "accepted": 18,
+          "source": "https://acmmmsys.org/"
+        },
+        {
+          "year": 2019,
+          "submitted": 52,
+          "accepted": 21,
+          "source": "https://acmmmsys.org/"
+        },
+        {
+          "year": 2018,
+          "submitted": 56,
+          "accepted": 12,
+          "source": "https://acmmmsys.org/"
+        },
+        {
+          "year": 2017,
+          "submitted": 47,
+          "accepted": 13,
+          "source": "https://acmmmsys.org/"
+        },
+        {
+          "year": 2016,
+          "submitted": 71,
+          "accepted": 20,
+          "source": "https://acmmmsys.org/"
+        },
+        {
+          "year": 2015,
+          "submitted": 41,
+          "accepted": 12,
+          "source": "https://acmmmsys.org/"
+        },
+        {
+          "year": 2014,
+          "submitted": 57,
+          "accepted": 15,
+          "source": "https://acmmmsys.org/"
+        },
+        {
+          "year": 2013,
+          "submitted": 63,
+          "accepted": 15,
+          "source": "https://acmmmsys.org/"
+        },
+        {
+          "year": 2011,
+          "submitted": 41,
+          "accepted": 15,
+          "source": "https://acmmmsys.org/"
+        },
+        {
+          "year": 2010,
+          "submitted": 59,
+          "accepted": 25,
+          "source": "https://acmmmsys.org/"
+        }
+      ]
+    },
+    {
+      "acronym": "SIGGRAPH",
+      "name": "ACM SIGGRAPH Conference (International Conference on Computer Graphics and Interactive Techniques)",
+      "path": "gm/SIGGRAPH.json",
+      "years": [
+        {
+          "year": 2025,
+          "accepted": 174,
+          "submitted": 771
+        },
+        {
+          "year": 2024,
+          "accepted": 134,
+          "submitted": 654
+        },
+        {
+          "year": 2023,
+          "accepted": 86,
+          "submitted": 371
+        },
+        {
+          "year": 2022,
+          "accepted": 61,
+          "submitted": 353
+        },
+        {
+          "year": 2021,
+          "accepted": 149,
+          "submitted": 449
+        },
+        {
+          "year": 2020,
+          "accepted": 124,
+          "submitted": 443
+        },
+        {
+          "year": 2019,
+          "accepted": 111,
+          "submitted": 385
+        },
+        {
+          "year": 2018,
+          "accepted": 128,
+          "submitted": 464
+        },
+        {
+          "year": 2017,
+          "accepted": 126,
+          "submitted": 439
+        },
+        {
+          "year": 2016,
+          "accepted": 119,
+          "submitted": 467
+        },
+        {
+          "year": 2015,
+          "accepted": 118,
+          "submitted": 462
+        },
+        {
+          "year": 2014,
+          "accepted": 127,
+          "submitted": 505
+        },
+        {
+          "year": 2013,
+          "accepted": 115,
+          "submitted": 480
+        }
+      ]
+    },
+    {
+      "acronym": "IMC",
+      "name": "ACM Internet Measurement Conference",
+      "path": "net/IMC.json",
+      "years": [
+        {
+          "year": 2024,
+          "accepted": 30,
+          "submitted": 158
+        },
+        {
+          "year": 2023,
+          "accepted": 38,
+          "submitted": 137
+        },
+        {
+          "year": 2022,
+          "accepted": 38,
+          "submitted": 143
+        },
+        {
+          "year": 2021,
+          "accepted": 38,
+          "submitted": 135
+        },
+        {
+          "year": 2020,
+          "accepted": 38,
+          "submitted": 142
+        },
+        {
+          "year": 2019,
+          "accepted": 29,
+          "submitted": 118
+        },
+        {
+          "year": 2017,
+          "accepted": 28,
+          "submitted": 100
+        },
+        {
+          "year": 2016,
+          "accepted": 25,
+          "submitted": 104
+        },
+        {
+          "year": 2015,
+          "accepted": 31,
+          "submitted": 96
+        },
+        {
+          "year": 2014,
+          "accepted": 32,
+          "submitted": 103
+        },
+        {
+          "year": 2013,
+          "accepted": 25,
+          "submitted": 92
+        }
+      ]
+    },
+    {
+      "acronym": "INFOCOM",
+      "name": "IEEE International Conference on Computer Communications",
+      "path": "net/INFOCOM.json",
+      "years": [
+        {
+          "year": 2026,
+          "accepted": 329,
+          "submitted": 1740,
+          "source": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11571487"
+        },
+        {
+          "year": 2025,
+          "accepted": 272,
+          "submitted": 1458
+        },
+        {
+          "year": 2024,
+          "accepted": 256,
+          "submitted": 1307
+        },
+        {
+          "year": 2023,
+          "accepted": 252,
+          "submitted": 1312
+        },
+        {
+          "year": 2022,
+          "accepted": 224,
+          "submitted": 1129
+        },
+        {
+          "year": 2021,
+          "accepted": 251,
+          "submitted": 1271
+        },
+        {
+          "year": 2020,
+          "accepted": 267,
+          "submitted": 1397
+        },
+        {
+          "year": 2019,
+          "accepted": 288,
+          "submitted": 1464
+        },
+        {
+          "year": 2018,
+          "accepted": 308,
+          "submitted": 1609
+        },
+        {
+          "year": 2017,
+          "accepted": 292,
+          "submitted": 1395
+        },
+        {
+          "year": 2016,
+          "accepted": 300,
+          "submitted": 1644
+        },
+        {
+          "year": 2015,
+          "accepted": 316,
+          "submitted": 1640
+        },
+        {
+          "year": 2014,
+          "accepted": 319,
+          "submitted": 1650
+        },
+        {
+          "year": 2013,
+          "accepted": 279,
+          "submitted": 1613
+        }
+      ]
+    },
+    {
+      "acronym": "MobiCom",
+      "name": "International Conference on Mobile Computing and Networking",
+      "path": "net/MobiCom.json",
+      "years": [
+        {
+          "year": 2025,
+          "accepted": 77,
+          "submitted": 588,
+          "source": "https://binbin-xie.github.io/"
+        },
+        {
+          "year": 2024,
+          "accepted": 103,
+          "submitted": 495,
+          "source": "https://www.cse.msu.edu/~ghtu/publications.html"
+        },
+        {
+          "year": 2023,
+          "accepted": 92,
+          "submitted": 377
+        },
+        {
+          "year": 2022,
+          "accepted": 56,
+          "submitted": 314
+        },
+        {
+          "year": 2021,
+          "accepted": 59,
+          "submitted": 297
+        },
+        {
+          "year": 2020,
+          "accepted": 62,
+          "submitted": 384
+        },
+        {
+          "year": 2019,
+          "accepted": 55,
+          "submitted": 290
+        },
+        {
+          "year": 2018,
+          "accepted": 42,
+          "submitted": 187
+        },
+        {
+          "year": 2017,
+          "accepted": 35,
+          "submitted": 186
+        },
+        {
+          "year": 2016,
+          "accepted": 31,
+          "submitted": 226
+        },
+        {
+          "year": 2015,
+          "accepted": 38,
+          "submitted": 207
+        },
+        {
+          "year": 2014,
+          "accepted": 36,
+          "submitted": 220
+        },
+        {
+          "year": 2013,
+          "accepted": 28,
+          "submitted": 207
+        }
+      ]
+    },
+    {
+      "acronym": "MobiSys",
+      "name": "ACM International Conference on Mobile Systems, Applications, and Services",
+      "path": "net/MobiSys.json",
+      "years": [
+        {
+          "year": 2026,
+          "accepted": 68,
+          "submitted": 304,
+          "source": "https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3745756"
+        },
+        {
+          "year": 2025,
+          "accepted": 42,
+          "submitted": 233,
+          "source": "https://dl.acm.org/doi/proceedings/10.1145/3711875"
+        },
+        {
+          "year": 2024,
+          "accepted": 43,
+          "submitted": 263
+        },
+        {
+          "year": 2023,
+          "accepted": 41,
+          "submitted": 198
+        },
+        {
+          "year": 2022,
+          "accepted": 38,
+          "submitted": 176
+        },
+        {
+          "year": 2021,
+          "accepted": 36,
+          "submitted": 166
+        },
+        {
+          "year": 2020,
+          "accepted": 34,
+          "submitted": 175
+        },
+        {
+          "year": 2019,
+          "accepted": 39,
+          "submitted": 172
+        },
+        {
+          "year": 2018,
+          "accepted": 37,
+          "submitted": 138
+        },
+        {
+          "year": 2017,
+          "accepted": 34,
+          "submitted": 188
+        },
+        {
+          "year": 2016,
+          "accepted": 31,
+          "submitted": 197
+        },
+        {
+          "year": 2015,
+          "accepted": 29,
+          "submitted": 219
+        },
+        {
+          "year": 2014,
+          "accepted": 25,
+          "submitted": 185
+        },
+        {
+          "year": 2013,
+          "accepted": 33,
+          "submitted": 211
+        }
+      ]
+    },
+    {
+      "acronym": "NSDI",
+      "name": "USENIX Symposium on Networked Systems Design and Implementation",
+      "path": "net/NSDI.json",
+      "years": [
+        {
+          "year": 2026,
+          "accepted": 150,
+          "submitted": 659,
+          "source": "https://www.usenix.org/sites/default/files/nsdi26-message.pdf"
+        },
+        {
+          "year": 2025,
+          "accepted": 83,
+          "submitted": 565
+        },
+        {
+          "year": 2024,
+          "accepted": 112,
+          "submitted": 601
+        },
+        {
+          "year": 2023,
+          "accepted": 96,
+          "submitted": 560
+        },
+        {
+          "year": 2022,
+          "accepted": 78,
+          "submitted": 396
+        },
+        {
+          "year": 2021,
+          "accepted": 59,
+          "submitted": 369
+        },
+        {
+          "year": 2020,
+          "accepted": 65,
+          "submitted": 354
+        },
+        {
+          "year": 2019,
+          "accepted": 49,
+          "submitted": 332
+        },
+        {
+          "year": 2018,
+          "accepted": 40,
+          "submitted": 255
+        },
+        {
+          "year": 2017,
+          "accepted": 46,
+          "submitted": 254
+        },
+        {
+          "year": 2016,
+          "accepted": 45,
+          "submitted": 225
+        },
+        {
+          "year": 2015,
+          "accepted": 42,
+          "submitted": 213
+        },
+        {
+          "year": 2014,
+          "accepted": 38,
+          "submitted": 223
+        },
+        {
+          "year": 2013,
+          "accepted": 38,
+          "submitted": 170
+        }
+      ]
+    },
+    {
+      "acronym": "SIGCOMM",
+      "name": "Annual Conference of the ACM SIGCOMM on the Applications, Technologies, Architectures, and Protocols for Computer Communication",
+      "path": "net/SIGCOMM.json",
+      "years": [
+        {
+          "year": 2026,
+          "accepted": 85,
+          "submitted": 445,
+          "source": "https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3789240#page=8.06"
+        },
+        {
+          "year": 2025,
+          "accepted": 75,
+          "submitted": 463
+        },
+        {
+          "year": 2024,
+          "accepted": 62,
+          "submitted": 366
+        },
+        {
+          "year": 2023,
+          "accepted": 71,
+          "submitted": 323
+        },
+        {
+          "year": 2022,
+          "accepted": 55,
+          "submitted": 280
+        },
+        {
+          "year": 2021,
+          "accepted": 55,
+          "submitted": 246
+        },
+        {
+          "year": 2020,
+          "accepted": 53,
+          "submitted": 250
+        },
+        {
+          "year": 2019,
+          "accepted": 32,
+          "submitted": 223
+        },
+        {
+          "year": 2018,
+          "accepted": 40,
+          "submitted": 220
+        },
+        {
+          "year": 2017,
+          "accepted": 36,
+          "submitted": 250
+        },
+        {
+          "year": 2016,
+          "accepted": 39,
+          "submitted": 231
+        },
+        {
+          "year": 2015,
+          "accepted": 40,
+          "submitted": 242
+        },
+        {
+          "year": 2014,
+          "accepted": 45,
+          "submitted": 242
+        },
+        {
+          "year": 2013,
+          "accepted": 38,
+          "submitted": 246
+        }
+      ]
+    },
+    {
+      "acronym": "SenSys",
+      "name": "ACM Conference on Embedded Networked Sensor Systems",
+      "path": "net/SenSys.json",
+      "years": [
+        {
+          "year": 2026,
+          "accepted": 99,
+          "submitted": 505,
+          "source": "https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3774906#page=15.12"
+        },
+        {
+          "year": 2025,
+          "accepted": 45,
+          "submitted": 235,
+          "source": "https://dl.acm.org/doi/proceedings/10.1145/3715014"
+        },
+        {
+          "year": 2023,
+          "accepted": 35,
+          "submitted": 179
+        },
+        {
+          "year": 2022,
+          "accepted": 52,
+          "submitted": 209
+        },
+        {
+          "year": 2021,
+          "accepted": 25,
+          "submitted": 139
+        },
+        {
+          "year": 2020,
+          "accepted": 43,
+          "submitted": 203
+        },
+        {
+          "year": 2019,
+          "accepted": 28,
+          "submitted": 144
+        },
+        {
+          "year": 2018,
+          "accepted": 23,
+          "submitted": 147
+        },
+        {
+          "year": 2017,
+          "accepted": 26,
+          "submitted": 152
+        },
+        {
+          "year": 2016,
+          "accepted": 21,
+          "submitted": 119
+        },
+        {
+          "year": 2015,
+          "accepted": 27,
+          "submitted": 132
+        },
+        {
+          "year": 2014,
+          "accepted": 21,
+          "submitted": 117
+        },
+        {
+          "year": 2013,
+          "accepted": 21,
+          "submitted": 123
+        }
+      ]
+    },
+    {
+      "acronym": "EMSOFT",
+      "name": "International Conference on Embedded Software",
+      "path": "new/EMSOFT.json",
+      "years": [
+        {
+          "year": 2024,
+          "accepted": 28,
+          "submitted": 129
+        },
+        {
+          "year": 2023,
+          "accepted": 21,
+          "submitted": 90
+        },
+        {
+          "year": 2022,
+          "accepted": 30,
+          "submitted": 118
+        },
+        {
+          "year": 2021,
+          "accepted": 28,
+          "submitted": 111
+        },
+        {
+          "year": 2020,
+          "accepted": 35,
+          "submitted": 138
+        },
+        {
+          "year": 2018,
+          "accepted": 27,
+          "submitted": 111
+        },
+        {
+          "year": 2016,
+          "accepted": 25,
+          "submitted": 97
+        },
+        {
+          "year": 2015,
+          "accepted": 22,
+          "submitted": 85
+        },
+        {
+          "year": 2014,
+          "accepted": 29,
+          "submitted": 117
+        },
+        {
+          "year": 2013,
+          "accepted": 27,
+          "submitted": 97
+        }
+      ]
+    },
+    {
+      "acronym": "RTSS",
+      "name": "IEEE Real-Time Systems Symposium",
+      "path": "new/RTSS.json",
+      "years": [
+        {
+          "year": 2025,
+          "accepted": 43,
+          "submitted": 200,
+          "source": "https://ieeexplore.ieee.org/document/11315099"
+        },
+        {
+          "year": 2024,
+          "accepted": 32,
+          "submitted": 140
+        },
+        {
+          "year": 2023,
+          "accepted": 32,
+          "submitted": 126
+        },
+        {
+          "year": 2022,
+          "accepted": 37,
+          "submitted": 128
+        },
+        {
+          "year": 2021,
+          "accepted": 39,
+          "submitted": 133
+        },
+        {
+          "year": 2020,
+          "accepted": 28,
+          "submitted": 140
+        },
+        {
+          "year": 2019,
+          "accepted": 39,
+          "submitted": 160
+        },
+        {
+          "year": 2018,
+          "accepted": 37,
+          "submitted": 166
+        },
+        {
+          "year": 2017,
+          "accepted": 31,
+          "submitted": 131
+        },
+        {
+          "year": 2016,
+          "accepted": 32,
+          "submitted": 137
+        },
+        {
+          "year": 2015,
+          "accepted": 34,
+          "submitted": 151
+        },
+        {
+          "year": 2014,
+          "accepted": 33,
+          "submitted": 154
+        },
+        {
+          "year": 2013,
+          "accepted": 36,
+          "submitted": 160
+        }
+      ]
+    },
+    {
+      "acronym": "WWW",
+      "name": "The ACM Web Conference",
+      "path": "new/WWW.json",
+      "years": [
+        {
+          "year": 2026,
+          "accepted": 676,
+          "submitted": 3370
+        },
+        {
+          "year": 2025,
+          "accepted": 409,
+          "submitted": 2062
+        },
+        {
+          "year": 2024,
+          "accepted": 405,
+          "submitted": 2008
+        },
+        {
+          "year": 2023,
+          "accepted": 365,
+          "submitted": 1783
+        },
+        {
+          "year": 2022,
+          "accepted": 323,
+          "submitted": 1822
+        },
+        {
+          "year": 2021,
+          "accepted": 355,
+          "submitted": 1736
+        },
+        {
+          "year": 2020,
+          "accepted": 219,
+          "submitted": 1129
+        },
+        {
+          "year": 2019,
+          "accepted": 225,
+          "submitted": 1247
+        },
+        {
+          "year": 2018,
+          "accepted": 170,
+          "submitted": 1155
+        },
+        {
+          "year": 2017,
+          "accepted": 164,
+          "submitted": 966
+        },
+        {
+          "year": 2016,
+          "accepted": 115,
+          "submitted": 727
+        },
+        {
+          "year": 2015,
+          "accepted": 131,
+          "submitted": 929
+        },
+        {
+          "year": 2014,
+          "accepted": 84,
+          "submitted": 645
+        },
+        {
+          "year": 2013,
+          "accepted": 125,
+          "submitted": 831
+        }
+      ]
+    },
+    {
+      "acronym": "Asiacrypt",
+      "name": "Asiacrypt: International Conference on the Theory and Application of Cryptology and Information Security",
+      "path": "sec/Asiacrypt.json",
+      "years": [
+        {
+          "year": 2025,
+          "accepted": 143,
+          "submitted": 533,
+          "source": "https://link.springer.com/book/10.1007/978-981-95-5018-0"
+        },
+        {
+          "year": 2024,
+          "accepted": 127,
+          "submitted": 433
+        },
+        {
+          "year": 2023,
+          "accepted": 106,
+          "submitted": 375
+        },
+        {
+          "year": 2022,
+          "accepted": 98,
+          "submitted": 363
+        },
+        {
+          "year": 2021,
+          "accepted": 95,
+          "submitted": 332
+        },
+        {
+          "year": 2020,
+          "accepted": 85,
+          "submitted": 328
+        },
+        {
+          "year": 2019,
+          "accepted": 71,
+          "submitted": 307
+        },
+        {
+          "year": 2018,
+          "accepted": 65,
+          "submitted": 234
+        },
+        {
+          "year": 2017,
+          "accepted": 67,
+          "submitted": 243
+        },
+        {
+          "year": 2016,
+          "accepted": 67,
+          "submitted": 240
+        },
+        {
+          "year": 2015,
+          "accepted": 64,
+          "submitted": 251
+        },
+        {
+          "year": 2014,
+          "accepted": 55,
+          "submitted": 255
+        },
+        {
+          "year": 2013,
+          "accepted": 54,
+          "submitted": 269
+        }
+      ]
+    },
+    {
+      "acronym": "CCS",
+      "name": "ACM Conference on Computer and Communications Security",
+      "path": "sec/CCS.json",
+      "years": [
+        {
+          "year": 2025,
+          "accepted": 316,
+          "submitted": 2278,
+          "source": "https://yhongcs.github.io/pub.html"
+        },
+        {
+          "year": 2024,
+          "accepted": 328,
+          "submitted": 1964,
+          "source": "https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3658644"
+        },
+        {
+          "year": 2023,
+          "accepted": 235,
+          "submitted": 1222
+        },
+        {
+          "year": 2022,
+          "accepted": 218,
+          "submitted": 971
+        },
+        {
+          "year": 2021,
+          "accepted": 196,
+          "submitted": 879
+        },
+        {
+          "year": 2020,
+          "accepted": 121,
+          "submitted": 715
+        },
+        {
+          "year": 2019,
+          "accepted": 149,
+          "submitted": 934
+        },
+        {
+          "year": 2018,
+          "accepted": 134,
+          "submitted": 809
+        },
+        {
+          "year": 2017,
+          "accepted": 151,
+          "submitted": 836
+        },
+        {
+          "year": 2016,
+          "accepted": 137,
+          "submitted": 831
+        },
+        {
+          "year": 2015,
+          "accepted": 128,
+          "submitted": 660
+        },
+        {
+          "year": 2014,
+          "accepted": 114,
+          "submitted": 585
+        },
+        {
+          "year": 2013,
+          "accepted": 105,
+          "submitted": 530
+        }
+      ]
+    },
+    {
+      "acronym": "Crypto",
+      "name": "International Cryptology Conference",
+      "path": "sec/Crypto.json",
+      "years": [
+        {
+          "year": 2026,
+          "accepted": 189,
+          "submitted": 781,
+          "source": "https://link.springer.com/book/10.1007/978-3-032-35367-2"
+        },
+        {
+          "year": 2025,
+          "accepted": 156,
+          "submitted": 643,
+          "source": "https://link.springer.com/book/10.1007/978-3-032-01855-7"
+        },
+        {
+          "year": 2024,
+          "accepted": 143,
+          "submitted": 519
+        },
+        {
+          "year": 2023,
+          "accepted": 124,
+          "submitted": 479
+        },
+        {
+          "year": 2022,
+          "accepted": 99,
+          "submitted": 452
+        },
+        {
+          "year": 2021,
+          "accepted": 103,
+          "submitted": 414
+        },
+        {
+          "year": 2020,
+          "accepted": 85,
+          "submitted": 371
+        },
+        {
+          "year": 2019,
+          "accepted": 81,
+          "submitted": 378
+        },
+        {
+          "year": 2018,
+          "accepted": 79,
+          "submitted": 351
+        },
+        {
+          "year": 2017,
+          "accepted": 72,
+          "submitted": 311
+        },
+        {
+          "year": 2016,
+          "accepted": 70,
+          "submitted": 274
+        },
+        {
+          "year": 2015,
+          "accepted": 74,
+          "submitted": 266
+        },
+        {
+          "year": 2014,
+          "accepted": 60,
+          "submitted": 227
+        },
+        {
+          "year": 2013,
+          "accepted": 61,
+          "submitted": 227
+        }
+      ]
+    },
+    {
+      "acronym": "Eurocrypt",
+      "name": "International Conference on the Theory and Applications of Cryptographic Techniques",
+      "path": "sec/Eurocrypt.json",
+      "years": [
+        {
+          "year": 2026,
+          "accepted": 143,
+          "submitted": 701
+        },
+        {
+          "year": 2025,
+          "accepted": 123,
+          "submitted": 602,
+          "source": "https://link.springer.com/book/10.1007/978-3-031-91107-1"
+        },
+        {
+          "year": 2024,
+          "accepted": 105,
+          "submitted": 482
+        },
+        {
+          "year": 2023,
+          "accepted": 109,
+          "submitted": 415
+        },
+        {
+          "year": 2022,
+          "accepted": 85,
+          "submitted": 369
+        },
+        {
+          "year": 2021,
+          "accepted": 78,
+          "submitted": 401
+        },
+        {
+          "year": 2020,
+          "accepted": 81,
+          "submitted": 375
+        },
+        {
+          "year": 2019,
+          "accepted": 76,
+          "submitted": 327
+        },
+        {
+          "year": 2018,
+          "accepted": 69,
+          "submitted": 294
+        },
+        {
+          "year": 2017,
+          "accepted": 67,
+          "submitted": 264
+        },
+        {
+          "year": 2016,
+          "accepted": 62,
+          "submitted": 274
+        },
+        {
+          "year": 2015,
+          "accepted": 57,
+          "submitted": 194
+        },
+        {
+          "year": 2014,
+          "accepted": 38,
+          "submitted": 197
+        },
+        {
+          "year": 2013,
+          "accepted": 41,
+          "submitted": 202
+        }
+      ]
+    },
+    {
+      "acronym": "IEEE S&P",
+      "name": "IEEE Symposium on Security and Privacy",
+      "path": "sec/IEEE S&P.json",
+      "years": [
+        {
+          "year": 2026,
+          "accepted": 253,
+          "submitted": 1995,
+          "source": "https://ieeexplore.ieee.org/document/11573590"
+        },
+        {
+          "year": 2025,
+          "accepted": 257,
+          "submitted": 1740,
+          "source": "https://ieeexplore.ieee.org/document/11023347"
+        },
+        {
+          "year": 2024,
+          "accepted": 261,
+          "submitted": 1466
+        },
+        {
+          "year": 2023,
+          "accepted": 199,
+          "submitted": 1147
+        },
+        {
+          "year": 2022,
+          "accepted": 147,
+          "submitted": 1012
+        },
+        {
+          "year": 2021,
+          "accepted": 115,
+          "submitted": 952
+        },
+        {
+          "year": 2020,
+          "accepted": 104,
+          "submitted": 841
+        },
+        {
+          "year": 2019,
+          "accepted": 84,
+          "submitted": 651
+        },
+        {
+          "year": 2018,
+          "accepted": 63,
+          "submitted": 533
+        },
+        {
+          "year": 2017,
+          "accepted": 60,
+          "submitted": 419
+        },
+        {
+          "year": 2016,
+          "accepted": 55,
+          "submitted": 398
+        },
+        {
+          "year": 2015,
+          "accepted": 55,
+          "submitted": 407
+        },
+        {
+          "year": 2014,
+          "accepted": 44,
+          "submitted": 333
+        },
+        {
+          "year": 2013,
+          "accepted": 38,
+          "submitted": 315
+        }
+      ]
+    },
+    {
+      "acronym": "NDSS",
+      "name": "Network and Distributed System Security Symposium",
+      "path": "sec/NDSS.json",
+      "years": [
+        {
+          "year": 2025,
+          "accepted": 211,
+          "submitted": 1311,
+          "source": "https://yhongcs.github.io/pub.html"
+        },
+        {
+          "year": 2024,
+          "accepted": 140,
+          "submitted": 682
+        },
+        {
+          "year": 2023,
+          "accepted": 94,
+          "submitted": 574
+        },
+        {
+          "year": 2022,
+          "accepted": 83,
+          "submitted": 513
+        },
+        {
+          "year": 2021,
+          "accepted": 87,
+          "submitted": 573
+        },
+        {
+          "year": 2020,
+          "accepted": 88,
+          "submitted": 506
+        },
+        {
+          "year": 2019,
+          "accepted": 89,
+          "submitted": 521
+        },
+        {
+          "year": 2018,
+          "accepted": 71,
+          "submitted": 331
+        },
+        {
+          "year": 2017,
+          "accepted": 68,
+          "submitted": 423
+        },
+        {
+          "year": 2016,
+          "accepted": 60,
+          "submitted": 389
+        },
+        {
+          "year": 2015,
+          "accepted": 51,
+          "submitted": 302
+        },
+        {
+          "year": 2014,
+          "accepted": 55,
+          "submitted": 295
+        },
+        {
+          "year": 2013,
+          "accepted": 47,
+          "submitted": 250
+        }
+      ]
+    },
+    {
+      "acronym": "USENIX Security",
+      "name": "USENIX Security Symposium",
+      "path": "sec/USENIX Security.json",
+      "years": [
+        {
+          "year": 2025,
+          "accepted": 407,
+          "submitted": 2385,
+          "source": "https://yhongcs.github.io/pub.html"
+        },
+        {
+          "year": 2024,
+          "accepted": 417,
+          "submitted": 2176
+        },
+        {
+          "year": 2023,
+          "accepted": 422,
+          "submitted": 1444
+        },
+        {
+          "year": 2022,
+          "accepted": 256,
+          "submitted": 1414
+        },
+        {
+          "year": 2021,
+          "accepted": 246,
+          "submitted": 1294
+        },
+        {
+          "year": 2020,
+          "accepted": 157,
+          "submitted": 977
+        },
+        {
+          "year": 2019,
+          "accepted": 113,
+          "submitted": 697
+        },
+        {
+          "year": 2018,
+          "accepted": 100,
+          "submitted": 500
+        },
+        {
+          "year": 2017,
+          "accepted": 85,
+          "submitted": 553
+        },
+        {
+          "year": 2016,
+          "accepted": 72,
+          "submitted": 451
+        },
+        {
+          "year": 2015,
+          "accepted": 67,
+          "submitted": 407
+        },
+        {
+          "year": 2014,
+          "accepted": 67,
+          "submitted": 350
+        },
+        {
+          "year": 2013,
+          "accepted": 44,
+          "submitted": 277
+        }
+      ]
+    },
+    {
+      "acronym": "ASE",
+      "name": "ACM/IEEE International Conference on Automated Software Engineering",
+      "path": "sw/ASE.json",
+      "years": [
+        {
+          "year": 2025,
+          "accepted": 246,
+          "submitted": 1181
+        },
+        {
+          "year": 2024,
+          "accepted": 155,
+          "submitted": 587
+        },
+        {
+          "year": 2023,
+          "accepted": 134,
+          "submitted": 629
+        },
+        {
+          "year": 2022,
+          "accepted": 116,
+          "submitted": 531
+        },
+        {
+          "year": 2021,
+          "accepted": 82,
+          "submitted": 427
+        },
+        {
+          "year": 2020,
+          "accepted": 93,
+          "submitted": 408
+        },
+        {
+          "year": 2019,
+          "accepted": 77,
+          "submitted": 377
+        },
+        {
+          "year": 2018,
+          "accepted": 64,
+          "submitted": 315
+        },
+        {
+          "year": 2017,
+          "accepted": 65,
+          "submitted": 314
+        },
+        {
+          "year": 2016,
+          "accepted": 53,
+          "submitted": 284
+        },
+        {
+          "year": 2015,
+          "accepted": 55,
+          "submitted": 289
+        },
+        {
+          "year": 2014,
+          "accepted": 55,
+          "submitted": 276
+        },
+        {
+          "year": 2013,
+          "accepted": 43,
+          "submitted": 310
+        }
+      ]
+    },
+    {
+      "acronym": "ECOOP",
+      "name": "European Conference on Object-Oriented Programming",
+      "path": "sw/ECOOP.json",
+      "years": [
+        {
+          "year": 2025,
+          "accepted": 42,
+          "submitted": 102,
+          "source": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol333-ecoop2025/LIPIcs.ECOOP.2025.0/LIPIcs.ECOOP.2025.0.pdf"
+        },
+        {
+          "year": 2024,
+          "accepted": 47,
+          "submitted": 112
+        },
+        {
+          "year": 2021,
+          "accepted": 22,
+          "submitted": 57
+        },
+        {
+          "year": 2020,
+          "accepted": 30,
+          "submitted": 71
+        },
+        {
+          "year": 2019,
+          "accepted": 28,
+          "submitted": 82
+        },
+        {
+          "year": 2018,
+          "accepted": 26,
+          "submitted": 66
+        },
+        {
+          "year": 2017,
+          "accepted": 27,
+          "submitted": 81
+        },
+        {
+          "year": 2016,
+          "accepted": 25,
+          "submitted": 79
+        },
+        {
+          "year": 2015,
+          "accepted": 31,
+          "submitted": 136
+        },
+        {
+          "year": 2014,
+          "accepted": 27,
+          "submitted": 101
+        },
+        {
+          "year": 2013,
+          "accepted": 29,
+          "submitted": 116
+        }
+      ]
+    },
+    {
+      "acronym": "FM",
+      "name": "International Symposium on Formal Methods",
+      "path": "sw/FM.json",
+      "years": [
+        {
+          "year": 2026,
+          "accepted": 43,
+          "submitted": 237,
+          "source": "https://link.springer.com/book/10.1007/978-3-032-26204-2"
+        },
+        {
+          "year": 2024,
+          "accepted": 31,
+          "submitted": 143
+        },
+        {
+          "year": 2023,
+          "accepted": 18,
+          "submitted": 75
+        },
+        {
+          "year": 2021,
+          "accepted": 35,
+          "submitted": 131
+        },
+        {
+          "year": 2019,
+          "accepted": 37,
+          "submitted": 129
+        },
+        {
+          "year": 2018,
+          "accepted": 35,
+          "submitted": 110
+        },
+        {
+          "year": 2016,
+          "accepted": 43,
+          "submitted": 162
+        },
+        {
+          "year": 2015,
+          "accepted": 32,
+          "submitted": 124
+        },
+        {
+          "year": 2014,
+          "accepted": 38,
+          "submitted": 150
+        }
+      ]
+    },
+    {
+      "acronym": "FSE-ESEC",
+      "name": "ACM International Conference on the Foundations of Software Engineering",
+      "path": "sw/FSE-ESEC.json",
+      "years": [
+        {
+          "year": 2026,
+          "accepted": 211,
+          "submitted": 922,
+          "source": "https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3803437#page=28.09"
+        },
+        {
+          "year": 2025,
+          "accepted": 135,
+          "submitted": 612,
+          "source": "https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3696630"
+        },
+        {
+          "year": 2024,
+          "accepted": 121,
+          "submitted": 474
+        },
+        {
+          "year": 2023,
+          "accepted": 127,
+          "submitted": 465
+        },
+        {
+          "year": 2022,
+          "accepted": 99,
+          "submitted": 449
+        },
+        {
+          "year": 2021,
+          "accepted": 97,
+          "submitted": 396
+        },
+        {
+          "year": 2020,
+          "accepted": 101,
+          "submitted": 360
+        },
+        {
+          "year": 2019,
+          "accepted": 74,
+          "submitted": 303
+        },
+        {
+          "year": 2018,
+          "accepted": 61,
+          "submitted": 289
+        },
+        {
+          "year": 2017,
+          "accepted": 72,
+          "submitted": 295
+        },
+        {
+          "year": 2016,
+          "accepted": 74,
+          "submitted": 266
+        },
+        {
+          "year": 2015,
+          "accepted": 74,
+          "submitted": 291
+        },
+        {
+          "year": 2014,
+          "accepted": 61,
+          "submitted": 280
+        },
+        {
+          "year": 2013,
+          "accepted": 51,
+          "submitted": 251
+        }
+      ]
+    },
+    {
+      "acronym": "ICFP",
+      "name": "ACM SIGPLAN International Conference on Functional Programming",
+      "path": "sw/ICFP.json",
+      "years": [
+        {
+          "year": 2024,
+          "accepted": 35,
+          "submitted": 106
+        },
+        {
+          "year": 2023,
+          "accepted": 33,
+          "submitted": 90
+        },
+        {
+          "year": 2022,
+          "accepted": 35,
+          "submitted": 102
+        },
+        {
+          "year": 2021,
+          "accepted": 35,
+          "submitted": 107
+        },
+        {
+          "year": 2020,
+          "accepted": 37,
+          "submitted": 101
+        },
+        {
+          "year": 2019,
+          "accepted": 39,
+          "submitted": 119
+        },
+        {
+          "year": 2018,
+          "accepted": 40,
+          "submitted": 120
+        },
+        {
+          "year": 2017,
+          "accepted": 44,
+          "submitted": 127
+        },
+        {
+          "year": 2016,
+          "accepted": 37,
+          "submitted": 118
+        },
+        {
+          "year": 2015,
+          "accepted": 35,
+          "submitted": 119
+        },
+        {
+          "year": 2014,
+          "accepted": 28,
+          "submitted": 97
+        },
+        {
+          "year": 2013,
+          "accepted": 40,
+          "submitted": 133
+        }
+      ]
+    },
+    {
+      "acronym": "ICSE",
+      "name": "International Conference on Software Engineering",
+      "path": "sw/ICSE.json",
+      "years": [
+        {
+          "year": 2025,
+          "accepted": 245,
+          "submitted": 1150,
+          "source": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11029769"
+        },
+        {
+          "year": 2024,
+          "accepted": 234,
+          "submitted": 1051
+        },
+        {
+          "year": 2023,
+          "accepted": 207,
+          "submitted": 780
+        },
+        {
+          "year": 2022,
+          "accepted": 197,
+          "submitted": 691
+        },
+        {
+          "year": 2021,
+          "accepted": 138,
+          "submitted": 615
+        },
+        {
+          "year": 2020,
+          "accepted": 129,
+          "submitted": 617
+        },
+        {
+          "year": 2019,
+          "accepted": 109,
+          "submitted": 504
+        },
+        {
+          "year": 2018,
+          "accepted": 105,
+          "submitted": 502
+        },
+        {
+          "year": 2017,
+          "accepted": 67,
+          "submitted": 415
+        },
+        {
+          "year": 2016,
+          "accepted": 101,
+          "submitted": 530
+        },
+        {
+          "year": 2015,
+          "accepted": 84,
+          "submitted": 452
+        },
+        {
+          "year": 2014,
+          "accepted": 99,
+          "submitted": 496
+        },
+        {
+          "year": 2013,
+          "accepted": 85,
+          "submitted": 461
+        }
+      ]
+    },
+    {
+      "acronym": "ISSTA",
+      "name": "ACM SIGSOFT International Symposium on Software Testing and Analysis",
+      "path": "sw/ISSTA.json",
+      "years": [
+        {
+          "year": 2025,
+          "accepted": 107,
+          "submitted": 550,
+          "source": "https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3713081"
+        },
+        {
+          "year": 2024,
+          "accepted": 143,
+          "submitted": 694
+        },
+        {
+          "year": 2023,
+          "accepted": 117,
+          "submitted": 406
+        },
+        {
+          "year": 2022,
+          "accepted": 61,
+          "submitted": 250
+        },
+        {
+          "year": 2021,
+          "accepted": 51,
+          "submitted": 233
+        },
+        {
+          "year": 2020,
+          "accepted": 43,
+          "submitted": 162
+        },
+        {
+          "year": 2019,
+          "accepted": 32,
+          "submitted": 142
+        },
+        {
+          "year": 2018,
+          "accepted": 31,
+          "submitted": 132
+        },
+        {
+          "year": 2017,
+          "accepted": 31,
+          "submitted": 118
+        },
+        {
+          "year": 2016,
+          "accepted": 37,
+          "submitted": 147
+        },
+        {
+          "year": 2015,
+          "accepted": 33,
+          "submitted": 119
+        },
+        {
+          "year": 2014,
+          "accepted": 36,
+          "submitted": 128
+        },
+        {
+          "year": 2013,
+          "accepted": 32,
+          "submitted": 124
+        }
+      ]
+    },
+    {
+      "acronym": "OOPSLA",
+      "name": "ACM SIGPLAN International Conference on Object-Oriented Programming, Systems, Languages, and Applications",
+      "path": "sw/OOPSLA.json",
+      "years": [
+        {
+          "year": 2024,
+          "accepted": 148,
+          "submitted": 384
+        },
+        {
+          "year": 2023,
+          "accepted": 110,
+          "submitted": 304
+        },
+        {
+          "year": 2022,
+          "accepted": 92,
+          "submitted": 294
+        },
+        {
+          "year": 2021,
+          "accepted": 71,
+          "submitted": 205
+        },
+        {
+          "year": 2020,
+          "accepted": 109,
+          "submitted": 302
+        },
+        {
+          "year": 2019,
+          "accepted": 73,
+          "submitted": 201
+        },
+        {
+          "year": 2018,
+          "accepted": 60,
+          "submitted": 216
+        },
+        {
+          "year": 2017,
+          "accepted": 66,
+          "submitted": 223
+        },
+        {
+          "year": 2016,
+          "accepted": 52,
+          "submitted": 203
+        },
+        {
+          "year": 2015,
+          "accepted": 53,
+          "submitted": 210
+        },
+        {
+          "year": 2014,
+          "accepted": 52,
+          "submitted": 186
+        },
+        {
+          "year": 2013,
+          "accepted": 50,
+          "submitted": 189
+        }
+      ]
+    },
+    {
+      "acronym": "OSDI",
+      "name": "USENIX Symposium on Operating Systems Design and Implementation",
+      "path": "sw/OSDI.json",
+      "years": [
+        {
+          "year": 2025,
+          "accepted": 48,
+          "submitted": 327,
+          "source": "https://paper.lingyunyang.com/reading-notes/conference/osdi-2025"
+        },
+        {
+          "year": 2024,
+          "accepted": 49,
+          "submitted": 272
+        },
+        {
+          "year": 2023,
+          "accepted": 54,
+          "submitted": 255
+        },
+        {
+          "year": 2022,
+          "accepted": 54,
+          "submitted": 253
+        },
+        {
+          "year": 2021,
+          "accepted": 31,
+          "submitted": 165
+        },
+        {
+          "year": 2020,
+          "accepted": 70,
+          "submitted": 400
+        },
+        {
+          "year": 2018,
+          "accepted": 47,
+          "submitted": 257
+        },
+        {
+          "year": 2016,
+          "accepted": 47,
+          "submitted": 260
+        },
+        {
+          "year": 2014,
+          "accepted": 42,
+          "submitted": 228
+        }
+      ]
+    },
+    {
+      "acronym": "PLDI",
+      "name": "ACM SIGPLAN Conference on Programming Language Design and Implementation",
+      "path": "sw/PLDI.json",
+      "years": [
+        {
+          "year": 2026,
+          "accepted": 106,
+          "submitted": 402,
+          "source": "https://dl.acm.org/doi/pdf/10.1145/3818664"
+        },
+        {
+          "year": 2025,
+          "accepted": 90,
+          "submitted": 324,
+          "source": "https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3554326"
+        },
+        {
+          "year": 2024,
+          "accepted": 89,
+          "submitted": 322
+        },
+        {
+          "year": 2023,
+          "accepted": 83,
+          "submitted": 281
+        },
+        {
+          "year": 2022,
+          "accepted": 68,
+          "submitted": 330
+        },
+        {
+          "year": 2021,
+          "accepted": 87,
+          "submitted": 320
+        },
+        {
+          "year": 2020,
+          "accepted": 77,
+          "submitted": 349
+        },
+        {
+          "year": 2019,
+          "accepted": 76,
+          "submitted": 281
+        },
+        {
+          "year": 2018,
+          "accepted": 55,
+          "submitted": 258
+        },
+        {
+          "year": 2017,
+          "accepted": 47,
+          "submitted": 322
+        },
+        {
+          "year": 2016,
+          "accepted": 48,
+          "submitted": 288
+        },
+        {
+          "year": 2015,
+          "accepted": 58,
+          "submitted": 303
+        },
+        {
+          "year": 2014,
+          "accepted": 52,
+          "submitted": 287
+        },
+        {
+          "year": 2013,
+          "accepted": 46,
+          "submitted": 267
+        }
+      ]
+    },
+    {
+      "acronym": "POPL",
+      "name": "ACM SIGPLAN Symposium on Principles of Programming Languages",
+      "path": "sw/POPL.json",
+      "years": [
+        {
+          "year": 2025,
+          "accepted": 79,
+          "submitted": 298
+        },
+        {
+          "year": 2024,
+          "accepted": 93,
+          "submitted": 314
+        },
+        {
+          "year": 2023,
+          "accepted": 74,
+          "submitted": 275
+        },
+        {
+          "year": 2022,
+          "accepted": 65,
+          "submitted": 286
+        },
+        {
+          "year": 2021,
+          "accepted": 61,
+          "submitted": 258
+        },
+        {
+          "year": 2020,
+          "accepted": 68,
+          "submitted": 247
+        },
+        {
+          "year": 2019,
+          "accepted": 77,
+          "submitted": 267
+        },
+        {
+          "year": 2018,
+          "accepted": 66,
+          "submitted": 271
+        },
+        {
+          "year": 2017,
+          "accepted": 64,
+          "submitted": 282
+        },
+        {
+          "year": 2016,
+          "accepted": 59,
+          "submitted": 252
+        },
+        {
+          "year": 2015,
+          "accepted": 52,
+          "submitted": 227
+        },
+        {
+          "year": 2014,
+          "accepted": 51,
+          "submitted": 220
+        },
+        {
+          "year": 2013,
+          "accepted": 43,
+          "submitted": 238
+        }
+      ]
+    },
+    {
+      "acronym": "SOSP",
+      "name": "Symposium on Operating Systems Principles",
+      "path": "sw/SOSP.json",
+      "years": [
+        {
+          "year": 2025,
+          "accepted": 66,
+          "submitted": 370,
+          "source": "https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3731569"
+        },
+        {
+          "year": 2024,
+          "accepted": 43,
+          "submitted": 245
+        },
+        {
+          "year": 2023,
+          "accepted": 43,
+          "submitted": 232
+        },
+        {
+          "year": 2021,
+          "accepted": 54,
+          "submitted": 348
+        },
+        {
+          "year": 2019,
+          "accepted": 38,
+          "submitted": 276
+        },
+        {
+          "year": 2017,
+          "accepted": 39,
+          "submitted": 232
+        },
+        {
+          "year": 2015,
+          "accepted": 30,
+          "submitted": 181
+        },
+        {
+          "year": 2013,
+          "accepted": 30,
+          "submitted": 157
+        }
+      ]
+    },
+    {
+      "acronym": "ASPLOS",
+      "name": "ACM International Conference on Architectural Support for Programming Languages and Operating Systems",
+      "path": "sys/ASPLOS.json",
+      "years": [
+        {
+          "year": 2026,
+          "accepted": 152,
+          "submitted": 1048,
+          "source": "https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3779212#page=4.08"
+        },
+        {
+          "year": 2025,
+          "accepted": 160,
+          "submitted": 912,
+          "source": "https://paper.lingyunyang.com/reading-notes/conference/asplos-2025"
+        },
+        {
+          "year": 2024,
+          "accepted": 193,
+          "submitted": 922
+        },
+        {
+          "year": 2023,
+          "accepted": 128,
+          "submitted": 600
+        },
+        {
+          "year": 2022,
+          "accepted": 80,
+          "submitted": 397
+        },
+        {
+          "year": 2021,
+          "accepted": 75,
+          "submitted": 398
+        },
+        {
+          "year": 2020,
+          "accepted": 86,
+          "submitted": 486
+        },
+        {
+          "year": 2019,
+          "accepted": 74,
+          "submitted": 351
+        },
+        {
+          "year": 2018,
+          "accepted": 56,
+          "submitted": 319
+        },
+        {
+          "year": 2017,
+          "accepted": 53,
+          "submitted": 320
+        },
+        {
+          "year": 2016,
+          "accepted": 53,
+          "submitted": 232
+        },
+        {
+          "year": 2015,
+          "accepted": 48,
+          "submitted": 287
+        },
+        {
+          "year": 2014,
+          "accepted": 49,
+          "submitted": 217
+        },
+        {
+          "year": 2013,
+          "accepted": 44,
+          "submitted": 193
+        }
+      ]
+    },
+    {
+      "acronym": "CASES",
+      "name": "International Conference on Compilers, Architectures, and Synthesis for Embedded Systems",
+      "path": "sys/CASES.json",
+      "years": [
+        {
+          "year": 2025,
+          "accepted": 23,
+          "submitted": 71,
+          "source": "https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3554326"
+        },
+        {
+          "year": 2024,
+          "accepted": 29,
+          "submitted": 103
+        },
+        {
+          "year": 2023,
+          "accepted": 21,
+          "submitted": 77
+        },
+        {
+          "year": 2022,
+          "accepted": 24,
+          "submitted": 100
+        },
+        {
+          "year": 2021,
+          "accepted": 11,
+          "submitted": 44
+        },
+        {
+          "year": 2018,
+          "accepted": 18,
+          "submitted": 74
+        },
+        {
+          "year": 2016,
+          "accepted": 18,
+          "submitted": 63
+        },
+        {
+          "year": 2015,
+          "accepted": 18,
+          "submitted": 49
+        },
+        {
+          "year": 2014,
+          "accepted": 24,
+          "submitted": 80
+        },
+        {
+          "year": 2013,
+          "accepted": 21,
+          "submitted": 68
+        }
+      ]
+    },
+    {
+      "acronym": "CODES-ISSS",
+      "name": "International Conference on Hardware/Software Codesign and System Synthesis",
+      "path": "sys/CODES-ISSS.json",
+      "years": [
+        {
+          "year": 2025,
+          "accepted": 25,
+          "submitted": 92,
+          "source": "https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3742873"
+        },
+        {
+          "year": 2024,
+          "accepted": 30,
+          "submitted": 102
+        },
+        {
+          "year": 2023,
+          "accepted": 17,
+          "submitted": 71
+        },
+        {
+          "year": 2022,
+          "accepted": 31,
+          "submitted": 127
+        },
+        {
+          "year": 2021,
+          "accepted": 18,
+          "submitted": 70
+        },
+        {
+          "year": 2018,
+          "accepted": 22,
+          "submitted": 86
+        },
+        {
+          "year": 2016,
+          "accepted": 21,
+          "submitted": 80
+        },
+        {
+          "year": 2015,
+          "accepted": 21,
+          "submitted": 79
+        },
+        {
+          "year": 2014,
+          "accepted": 30,
+          "submitted": 117
+        },
+        {
+          "year": 2013,
+          "accepted": 31,
+          "submitted": 111
+        }
+      ]
+    },
+    {
+      "acronym": "DAC",
+      "name": "Design Automation Conference",
+      "path": "sys/DAC.json",
+      "years": [
+        {
+          "year": 2025,
+          "accepted": 420,
+          "submitted": 1862,
+          "source": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11132880"
+        },
+        {
+          "year": 2024,
+          "accepted": 337,
+          "submitted": 1545
+        },
+        {
+          "year": 2023,
+          "accepted": 263,
+          "submitted": 1156
+        },
+        {
+          "year": 2022,
+          "accepted": 223,
+          "submitted": 987
+        },
+        {
+          "year": 2021,
+          "accepted": 215,
+          "submitted": 914
+        },
+        {
+          "year": 2020,
+          "accepted": 228,
+          "submitted": 984
+        },
+        {
+          "year": 2019,
+          "accepted": 202,
+          "submitted": 815
+        },
+        {
+          "year": 2018,
+          "accepted": 168,
+          "submitted": 691
+        },
+        {
+          "year": 2013,
+          "accepted": 155,
+          "submitted": 740
+        }
+      ]
+    },
+    {
+      "acronym": "EuroSys",
+      "name": "European Conference on Computer Systems",
+      "path": "sys/EuroSys.json",
+      "years": [
+        {
+          "year": 2025,
+          "accepted": 85,
+          "submitted": 696,
+          "source": "https://paper.lingyunyang.com/reading-notes/conference/eurosys-2025"
+        },
+        {
+          "year": 2024,
+          "accepted": 71,
+          "submitted": 484
+        },
+        {
+          "year": 2023,
+          "accepted": 54,
+          "submitted": 323
+        },
+        {
+          "year": 2022,
+          "accepted": 45,
+          "submitted": 161
+        },
+        {
+          "year": 2021,
+          "accepted": 38,
+          "submitted": 191
+        },
+        {
+          "year": 2020,
+          "accepted": 43,
+          "submitted": 234
+        },
+        {
+          "year": 2019,
+          "accepted": 45,
+          "submitted": 207
+        },
+        {
+          "year": 2018,
+          "accepted": 43,
+          "submitted": 262
+        },
+        {
+          "year": 2017,
+          "accepted": 41,
+          "submitted": 188
+        },
+        {
+          "year": 2016,
+          "accepted": 38,
+          "submitted": 180
+        },
+        {
+          "year": 2015,
+          "accepted": 32,
+          "submitted": 150
+        },
+        {
+          "year": 2014,
+          "accepted": 27,
+          "submitted": 147
+        },
+        {
+          "year": 2013,
+          "accepted": 28,
+          "submitted": 143
+        }
+      ]
+    },
+    {
+      "acronym": "FAST",
+      "name": "USENIX Conference on File and Storage Technologies",
+      "path": "sys/FAST.json",
+      "years": [
+        {
+          "year": 2026,
+          "accepted": 31,
+          "submitted": 177
+        },
+        {
+          "year": 2025,
+          "accepted": 36,
+          "submitted": 167
+        },
+        {
+          "year": 2024,
+          "accepted": 22,
+          "submitted": 123
+        },
+        {
+          "year": 2023,
+          "accepted": 28,
+          "submitted": 122
+        },
+        {
+          "year": 2022,
+          "accepted": 28,
+          "submitted": 130
+        },
+        {
+          "year": 2021,
+          "accepted": 28,
+          "submitted": 130
+        },
+        {
+          "year": 2020,
+          "accepted": 23,
+          "submitted": 138
+        },
+        {
+          "year": 2019,
+          "accepted": 26,
+          "submitted": 145
+        },
+        {
+          "year": 2018,
+          "accepted": 23,
+          "submitted": 139
+        },
+        {
+          "year": 2017,
+          "accepted": 27,
+          "submitted": 116
+        },
+        {
+          "year": 2016,
+          "accepted": 27,
+          "submitted": 115
+        },
+        {
+          "year": 2015,
+          "accepted": 28,
+          "submitted": 130
+        },
+        {
+          "year": 2014,
+          "accepted": 24,
+          "submitted": 133
+        },
+        {
+          "year": 2013,
+          "accepted": 24,
+          "submitted": 127
+        }
+      ]
+    },
+    {
+      "acronym": "HPCA",
+      "name": "IEEE International Symposium on High-Performance Computer Architecture",
+      "path": "sys/HPCA.json",
+      "years": [
+        {
+          "year": 2026,
+          "accepted": 119,
+          "submitted": 602
+        },
+        {
+          "year": 2025,
+          "accepted": 112,
+          "submitted": 534,
+          "source": "https://paper.lingyunyang.com/reading-notes/conference/hpca-2025"
+        },
+        {
+          "year": 2024,
+          "accepted": 75,
+          "submitted": 410
+        },
+        {
+          "year": 2023,
+          "accepted": 91,
+          "submitted": 364
+        },
+        {
+          "year": 2022,
+          "accepted": 80,
+          "submitted": 273
+        },
+        {
+          "year": 2021,
+          "accepted": 61,
+          "submitted": 260
+        },
+        {
+          "year": 2020,
+          "accepted": 48,
+          "submitted": 248
+        },
+        {
+          "year": 2019,
+          "accepted": 46,
+          "submitted": 233
+        },
+        {
+          "year": 2018,
+          "accepted": 54,
+          "submitted": 260
+        },
+        {
+          "year": 2017,
+          "accepted": 50,
+          "submitted": 224
+        },
+        {
+          "year": 2016,
+          "accepted": 53,
+          "submitted": 240
+        },
+        {
+          "year": 2015,
+          "accepted": 51,
+          "submitted": 228
+        },
+        {
+          "year": 2014,
+          "accepted": 55,
+          "submitted": 215
+        },
+        {
+          "year": 2013,
+          "accepted": 51,
+          "submitted": 249
+        }
+      ]
+    },
+    {
+      "acronym": "HPDC",
+      "name": "International Symposium on High-Performance Parallel Distributed Computing",
+      "path": "sys/HPDC.json",
+      "years": [
+        {
+          "year": 2025,
+          "accepted": 25,
+          "submitted": 133,
+          "source": "https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3731545"
+        },
+        {
+          "year": 2024,
+          "accepted": 26,
+          "submitted": 152
+        },
+        {
+          "year": 2023,
+          "accepted": 22,
+          "submitted": 104
+        },
+        {
+          "year": 2022,
+          "accepted": 21,
+          "submitted": 108
+        },
+        {
+          "year": 2021,
+          "accepted": 19,
+          "submitted": 92
+        },
+        {
+          "year": 2020,
+          "accepted": 16,
+          "submitted": 71
+        },
+        {
+          "year": 2019,
+          "accepted": 22,
+          "submitted": 106
+        },
+        {
+          "year": 2018,
+          "accepted": 22,
+          "submitted": 111
+        },
+        {
+          "year": 2017,
+          "accepted": 19,
+          "submitted": 100
+        },
+        {
+          "year": 2016,
+          "accepted": 20,
+          "submitted": 129
+        },
+        {
+          "year": 2015,
+          "accepted": 19,
+          "submitted": 116
+        },
+        {
+          "year": 2014,
+          "accepted": 21,
+          "submitted": 130
+        },
+        {
+          "year": 2013,
+          "accepted": 20,
+          "submitted": 131
+        }
+      ]
+    },
+    {
+      "acronym": "ICCAD",
+      "name": "IEEE/ACM International Conference on Computer Aided Design",
+      "path": "sys/ICCAD.json",
+      "years": [
+        {
+          "year": 2025,
+          "accepted": 266,
+          "submitted": 1078,
+          "source": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11240766"
+        },
+        {
+          "year": 2024,
+          "accepted": 195,
+          "submitted": 802
+        },
+        {
+          "year": 2023,
+          "accepted": 172,
+          "submitted": 750
+        },
+        {
+          "year": 2022,
+          "accepted": 132,
+          "submitted": 595
+        },
+        {
+          "year": 2021,
+          "accepted": 121,
+          "submitted": 514
+        },
+        {
+          "year": 2020,
+          "accepted": 127,
+          "submitted": 470
+        },
+        {
+          "year": 2019,
+          "accepted": 94,
+          "submitted": 394
+        },
+        {
+          "year": 2018,
+          "accepted": 98,
+          "submitted": 400
+        },
+        {
+          "year": 2017,
+          "accepted": 105,
+          "submitted": 399
+        },
+        {
+          "year": 2016,
+          "accepted": 97,
+          "submitted": 409
+        },
+        {
+          "year": 2015,
+          "accepted": 94,
+          "submitted": 382
+        },
+        {
+          "year": 2014,
+          "accepted": 77,
+          "submitted": 304
+        },
+        {
+          "year": 2013,
+          "accepted": 92,
+          "submitted": 354
+        }
+      ]
+    },
+    {
+      "acronym": "ICS",
+      "name": "International Conference on Supercomputing",
+      "path": "sys/ICS.json",
+      "years": [
+        {
+          "year": 2025,
+          "accepted": 83,
+          "submitted": 320,
+          "source": "https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3721145"
+        },
+        {
+          "year": 2024,
+          "accepted": 45,
+          "submitted": 125
+        },
+        {
+          "year": 2023,
+          "accepted": 40,
+          "submitted": 136
+        },
+        {
+          "year": 2022,
+          "accepted": 39,
+          "submitted": 165
+        },
+        {
+          "year": 2021,
+          "accepted": 39,
+          "submitted": 157
+        },
+        {
+          "year": 2020,
+          "accepted": 40,
+          "submitted": 132
+        },
+        {
+          "year": 2019,
+          "accepted": 45,
+          "submitted": 193
+        },
+        {
+          "year": 2018,
+          "accepted": 36,
+          "submitted": 193
+        },
+        {
+          "year": 2017,
+          "accepted": 28,
+          "submitted": 177
+        },
+        {
+          "year": 2016,
+          "accepted": 43,
+          "submitted": 180
+        },
+        {
+          "year": 2015,
+          "accepted": 40,
+          "submitted": 160
+        },
+        {
+          "year": 2014,
+          "accepted": 34,
+          "submitted": 160
+        },
+        {
+          "year": 2013,
+          "accepted": 43,
+          "submitted": 202
+        }
+      ]
+    },
+    {
+      "acronym": "IPDPS",
+      "name": "IEEE International Parallel and Distributed Processing Symposium",
+      "path": "sys/IPDPS.json",
+      "years": [
+        {
+          "year": 2026,
+          "accepted": 101,
+          "submitted": 434,
+          "source": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11575322"
+        },
+        {
+          "year": 2025,
+          "accepted": 105,
+          "submitted": 425,
+          "source": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11078542"
+        },
+        {
+          "year": 2024,
+          "accepted": 88,
+          "submitted": 337,
+          "source": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10579209"
+        },
+        {
+          "year": 2023,
+          "accepted": 95,
+          "submitted": 369
+        },
+        {
+          "year": 2022,
+          "accepted": 123,
+          "submitted": 474
+        },
+        {
+          "year": 2021,
+          "accepted": 105,
+          "submitted": 462
+        },
+        {
+          "year": 2020,
+          "accepted": 110,
+          "submitted": 446
+        },
+        {
+          "year": 2019,
+          "accepted": 103,
+          "submitted": 372
+        },
+        {
+          "year": 2018,
+          "accepted": 113,
+          "submitted": 436
+        },
+        {
+          "year": 2017,
+          "accepted": 116,
+          "submitted": 508
+        },
+        {
+          "year": 2016,
+          "accepted": 114,
+          "submitted": 496
+        },
+        {
+          "year": 2015,
+          "accepted": 109,
+          "submitted": 496
+        },
+        {
+          "year": 2014,
+          "accepted": 114,
+          "submitted": 541
+        },
+        {
+          "year": 2013,
+          "accepted": 108,
+          "submitted": 500
+        }
+      ]
+    },
+    {
+      "acronym": "ISCA",
+      "name": "International Symposium on Computer Architecture",
+      "path": "sys/ISCA.json",
+      "years": [
+        {
+          "year": 2025,
+          "accepted": 132,
+          "submitted": 570,
+          "source": "https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3695053#page=17.11"
+        },
+        {
+          "year": 2024,
+          "accepted": 83,
+          "submitted": 423
+        },
+        {
+          "year": 2023,
+          "accepted": 79,
+          "submitted": 372
+        },
+        {
+          "year": 2022,
+          "accepted": 67,
+          "submitted": 400
+        },
+        {
+          "year": 2021,
+          "accepted": 76,
+          "submitted": 407
+        },
+        {
+          "year": 2020,
+          "accepted": 77,
+          "submitted": 428
+        },
+        {
+          "year": 2019,
+          "accepted": 62,
+          "submitted": 365
+        },
+        {
+          "year": 2018,
+          "accepted": 64,
+          "submitted": 367
+        },
+        {
+          "year": 2017,
+          "accepted": 54,
+          "submitted": 322
+        },
+        {
+          "year": 2016,
+          "accepted": 57,
+          "submitted": 291
+        },
+        {
+          "year": 2015,
+          "accepted": 58,
+          "submitted": 305
+        },
+        {
+          "year": 2014,
+          "accepted": 46,
+          "submitted": 258
+        },
+        {
+          "year": 2013,
+          "accepted": 56,
+          "submitted": 288
+        }
+      ]
+    },
+    {
+      "acronym": "MICRO",
+      "name": "IEEE/ACM International Symposium on Microarchitecture",
+      "path": "sys/MICRO.json",
+      "years": [
+        {
+          "year": 2025,
+          "accepted": 123,
+          "submitted": 597,
+          "source": "https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3725843"
+        },
+        {
+          "year": 2024,
+          "accepted": 113,
+          "submitted": 497,
+          "source": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10764564"
+        },
+        {
+          "year": 2023,
+          "accepted": 101,
+          "submitted": 434
+        },
+        {
+          "year": 2022,
+          "accepted": 83,
+          "submitted": 366
+        },
+        {
+          "year": 2021,
+          "accepted": 94,
+          "submitted": 430
+        },
+        {
+          "year": 2020,
+          "accepted": 82,
+          "submitted": 446
+        },
+        {
+          "year": 2019,
+          "accepted": 79,
+          "submitted": 344
+        },
+        {
+          "year": 2018,
+          "accepted": 74,
+          "submitted": 351
+        },
+        {
+          "year": 2017,
+          "accepted": 61,
+          "submitted": 327
+        },
+        {
+          "year": 2016,
+          "accepted": 61,
+          "submitted": 288
+        },
+        {
+          "year": 2015,
+          "accepted": 61,
+          "submitted": 283
+        },
+        {
+          "year": 2014,
+          "accepted": 53,
+          "submitted": 279
+        },
+        {
+          "year": 2013,
+          "accepted": 39,
+          "submitted": 239
+        }
+      ]
+    },
+    {
+      "acronym": "PPoPP",
+      "name": "ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming",
+      "path": "sys/PPoPP.json",
+      "years": [
+        {
+          "year": 2026,
+          "accepted": 51,
+          "submitted": 276,
+          "source": "https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3774934"
+        },
+        {
+          "year": 2025,
+          "accepted": 38,
+          "submitted": 189,
+          "source": "https://paper.lingyunyang.com/reading-notes/conference/ppopp-2025"
+        },
+        {
+          "year": 2024,
+          "accepted": 32,
+          "submitted": 151
+        },
+        {
+          "year": 2023,
+          "accepted": 31,
+          "submitted": 131
+        },
+        {
+          "year": 2022,
+          "accepted": 29,
+          "submitted": 118
+        },
+        {
+          "year": 2021,
+          "accepted": 31,
+          "submitted": 150
+        },
+        {
+          "year": 2020,
+          "accepted": 28,
+          "submitted": 121
+        },
+        {
+          "year": 2019,
+          "accepted": 29,
+          "submitted": 152
+        },
+        {
+          "year": 2018,
+          "accepted": 28,
+          "submitted": 139
+        },
+        {
+          "year": 2017,
+          "accepted": 29,
+          "submitted": 132
+        },
+        {
+          "year": 2016,
+          "accepted": 29,
+          "submitted": 146
+        },
+        {
+          "year": 2015,
+          "accepted": 23,
+          "submitted": 135
+        },
+        {
+          "year": 2014,
+          "accepted": 28,
+          "submitted": 184
+        },
+        {
+          "year": 2013,
+          "accepted": 26,
+          "submitted": 146
+        }
+      ]
+    },
+    {
+      "acronym": "RTAS",
+      "name": "IEEE Real-Time and Embedded Technology and Applications Symposium",
+      "path": "sys/RTAS.json",
+      "years": [
+        {
+          "year": 2026,
+          "accepted": 27,
+          "submitted": 108,
+          "source": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11558399"
+        },
+        {
+          "year": 2025,
+          "accepted": 30,
+          "submitted": 109,
+          "source": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11018779"
+        },
+        {
+          "year": 2024,
+          "accepted": 29,
+          "submitted": 124,
+          "source": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10568067"
+        },
+        {
+          "year": 2023,
+          "accepted": 25,
+          "submitted": 93
+        },
+        {
+          "year": 2022,
+          "accepted": 22,
+          "submitted": 91
+        },
+        {
+          "year": 2021,
+          "accepted": 31,
+          "submitted": 114
+        },
+        {
+          "year": 2020,
+          "accepted": 29,
+          "submitted": 107
+        },
+        {
+          "year": 2019,
+          "accepted": 30,
+          "submitted": 116
+        },
+        {
+          "year": 2018,
+          "accepted": 27,
+          "submitted": 79
+        },
+        {
+          "year": 2017,
+          "accepted": 29,
+          "submitted": 85
+        },
+        {
+          "year": 2016,
+          "accepted": 25,
+          "submitted": 92
+        },
+        {
+          "year": 2015,
+          "accepted": 27,
+          "submitted": 124
+        },
+        {
+          "year": 2014,
+          "accepted": 27,
+          "submitted": 133
+        },
+        {
+          "year": 2013,
+          "accepted": 28,
+          "submitted": 96
+        }
+      ]
+    },
+    {
+      "acronym": "SC",
+      "name": "The International Conference for High Performance Computing, Networking, Storage and Analysis",
+      "path": "sys/SC.json",
+      "years": [
+        {
+          "year": 2025,
+          "accepted": 136,
+          "submitted": 623,
+          "source": "https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3712285#page=4.35"
+        },
+        {
+          "year": 2024,
+          "accepted": 99,
+          "submitted": 470
+        },
+        {
+          "year": 2023,
+          "accepted": 90,
+          "submitted": 376
+        },
+        {
+          "year": 2022,
+          "accepted": 81,
+          "submitted": 320
+        },
+        {
+          "year": 2021,
+          "accepted": 98,
+          "submitted": 379
+        },
+        {
+          "year": 2020,
+          "accepted": 95,
+          "submitted": 378
+        },
+        {
+          "year": 2019,
+          "accepted": 87,
+          "submitted": 339
+        },
+        {
+          "year": 2018,
+          "accepted": 68,
+          "submitted": 288
+        },
+        {
+          "year": 2017,
+          "accepted": 61,
+          "submitted": 327
+        },
+        {
+          "year": 2016,
+          "accepted": 81,
+          "submitted": 442
+        },
+        {
+          "year": 2015,
+          "accepted": 79,
+          "submitted": 358
+        },
+        {
+          "year": 2014,
+          "accepted": 81,
+          "submitted": 394
+        },
+        {
+          "year": 2013,
+          "accepted": 90,
+          "submitted": 456
+        }
+      ]
+    },
+    {
+      "acronym": "SIGMETRICS",
+      "name": "ACM SIGMETRICS International Conference on Measurement and Modeling of Computer Systems",
+      "path": "sys/SIGMETRICS.json",
+      "years": [
+        {
+          "year": 2025,
+          "accepted": 66,
+          "submitted": 382,
+          "source": "https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3726854"
+        },
+        {
+          "year": 2024,
+          "accepted": 52,
+          "submitted": 336
+        },
+        {
+          "year": 2023,
+          "accepted": 54,
+          "submitted": 339
+        },
+        {
+          "year": 2022,
+          "accepted": 59,
+          "submitted": 303
+        },
+        {
+          "year": 2021,
+          "accepted": 38,
+          "submitted": 315
+        },
+        {
+          "year": 2020,
+          "accepted": 55,
+          "submitted": 280
+        },
+        {
+          "year": 2019,
+          "accepted": 50,
+          "submitted": 317
+        },
+        {
+          "year": 2018,
+          "accepted": 54,
+          "submitted": 270
+        },
+        {
+          "year": 2017,
+          "accepted": 26,
+          "submitted": 203
+        },
+        {
+          "year": 2016,
+          "accepted": 28,
+          "submitted": 208
+        },
+        {
+          "year": 2015,
+          "accepted": 32,
+          "submitted": 239
+        },
+        {
+          "year": 2014,
+          "accepted": 40,
+          "submitted": 237
+        },
+        {
+          "year": 2013,
+          "accepted": 26,
+          "submitted": 196
+        }
+      ]
+    },
+    {
+      "acronym": "USENIX ATC",
+      "name": "USENIX Annual Technical Conference",
+      "path": "sys/USENIX ATC.json",
+      "years": [
+        {
+          "year": 2025,
+          "accepted": 100,
+          "submitted": 634,
+          "source": "https://paper.lingyunyang.com/reading-notes/conference/atc-2025"
+        },
+        {
+          "year": 2024,
+          "accepted": 77,
+          "submitted": 481
+        },
+        {
+          "year": 2023,
+          "accepted": 62,
+          "submitted": 334
+        },
+        {
+          "year": 2022,
+          "accepted": 62,
+          "submitted": 371
+        },
+        {
+          "year": 2021,
+          "accepted": 63,
+          "submitted": 316
+        },
+        {
+          "year": 2020,
+          "accepted": 65,
+          "submitted": 348
+        },
+        {
+          "year": 2019,
+          "accepted": 69,
+          "submitted": 321
+        },
+        {
+          "year": 2018,
+          "accepted": 72,
+          "submitted": 347
+        },
+        {
+          "year": 2017,
+          "accepted": 57,
+          "submitted": 254
+        },
+        {
+          "year": 2016,
+          "accepted": 46,
+          "submitted": 213
+        },
+        {
+          "year": 2015,
+          "accepted": 45,
+          "submitted": 189
+        },
+        {
+          "year": 2014,
+          "accepted": 31,
+          "submitted": 196
+        },
+        {
+          "year": 2013,
+          "accepted": 27,
+          "submitted": 195
+        }
+      ]
+    },
+    {
+      "acronym": "CAV",
+      "name": "International Conference on Computer-Aided Verification",
+      "path": "th/CAV.json",
+      "years": [
+        {
+          "year": 2025,
+          "accepted": 79,
+          "submitted": 305
+        },
+        {
+          "year": 2024,
+          "accepted": 69,
+          "submitted": 317
+        },
+        {
+          "year": 2023,
+          "accepted": 67,
+          "submitted": 261
+        },
+        {
+          "year": 2022,
+          "accepted": 51,
+          "submitted": 209
+        },
+        {
+          "year": 2021,
+          "accepted": 79,
+          "submitted": 290
+        },
+        {
+          "year": 2020,
+          "accepted": 65,
+          "submitted": 240
+        },
+        {
+          "year": 2019,
+          "accepted": 67,
+          "submitted": 258
+        },
+        {
+          "year": 2018,
+          "accepted": 65,
+          "submitted": 215
+        },
+        {
+          "year": 2017,
+          "accepted": 57,
+          "submitted": 191
+        },
+        {
+          "year": 2016,
+          "accepted": 58,
+          "submitted": 195
+        },
+        {
+          "year": 2015,
+          "accepted": 69,
+          "submitted": 252
+        },
+        {
+          "year": 2014,
+          "accepted": 57,
+          "submitted": 229
+        },
+        {
+          "year": 2013,
+          "accepted": 70,
+          "submitted": 209
+        }
+      ]
+    },
+    {
+      "acronym": "CCC",
+      "name": "Computational Complexity Conference",
+      "path": "th/CCC.json",
+      "years": [
+        {
+          "year": 2025,
+          "accepted": 36,
+          "submitted": 91,
+          "source": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol339-ccc2025/LIPIcs.CCC.2025.0/LIPIcs.CCC.2025.0.pdf#page=9.11"
+        },
+        {
+          "year": 2024,
+          "accepted": 36,
+          "submitted": 105
+        },
+        {
+          "year": 2023,
+          "accepted": 36,
+          "submitted": 74
+        },
+        {
+          "year": 2022,
+          "accepted": 38,
+          "submitted": 89
+        },
+        {
+          "year": 2021,
+          "accepted": 41,
+          "submitted": 116
+        },
+        {
+          "year": 2020,
+          "accepted": 38,
+          "submitted": 101
+        },
+        {
+          "year": 2019,
+          "accepted": 32,
+          "submitted": 99
+        },
+        {
+          "year": 2018,
+          "accepted": 28,
+          "submitted": 74
+        },
+        {
+          "year": 2017,
+          "accepted": 33,
+          "submitted": 98
+        },
+        {
+          "year": 2016,
+          "accepted": 34,
+          "submitted": 91
+        },
+        {
+          "year": 2015,
+          "accepted": 30,
+          "submitted": 110
+        },
+        {
+          "year": 2014,
+          "accepted": 29,
+          "submitted": 94
+        },
+        {
+          "year": 2013,
+          "accepted": 29,
+          "submitted": 90
+        }
+      ]
+    },
+    {
+      "acronym": "FOCS",
+      "name": "IEEE Annual Symposium on Foundations of Computer Science",
+      "path": "th/FOCS.json",
+      "years": [
+        {
+          "year": 2025,
+          "accepted": 137,
+          "submitted": 546,
+          "source": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11369190"
+        },
+        {
+          "year": 2024,
+          "accepted": 131,
+          "submitted": 500
+        },
+        {
+          "year": 2023,
+          "accepted": 141,
+          "submitted": 421
+        },
+        {
+          "year": 2022,
+          "accepted": 110,
+          "submitted": 296
+        },
+        {
+          "year": 2021,
+          "accepted": 117,
+          "submitted": 340
+        },
+        {
+          "year": 2020,
+          "accepted": 127,
+          "submitted": 399
+        },
+        {
+          "year": 2019,
+          "accepted": 92,
+          "submitted": 318
+        },
+        {
+          "year": 2018,
+          "accepted": 86,
+          "submitted": 320
+        },
+        {
+          "year": 2017,
+          "accepted": 90,
+          "submitted": 323
+        },
+        {
+          "year": 2016,
+          "accepted": 85,
+          "submitted": 307
+        },
+        {
+          "year": 2015,
+          "accepted": 86,
+          "submitted": 314
+        },
+        {
+          "year": 2014,
+          "accepted": 68,
+          "submitted": 273
+        },
+        {
+          "year": 2013,
+          "accepted": 79,
+          "submitted": 281
+        }
+      ]
+    },
+    {
+      "acronym": "ICALP",
+      "name": "International Colloquium on Automata, Languages and Programming",
+      "path": "th/ICALP.json",
+      "years": [
+        {
+          "year": 2025,
+          "accepted": 170,
+          "submitted": 580
+        },
+        {
+          "year": 2024,
+          "accepted": 153,
+          "submitted": 519
+        },
+        {
+          "year": 2023,
+          "accepted": 132,
+          "submitted": 443
+        },
+        {
+          "year": 2022,
+          "accepted": 127,
+          "submitted": 433
+        },
+        {
+          "year": 2021,
+          "accepted": 137,
+          "submitted": 362
+        },
+        {
+          "year": 2020,
+          "accepted": 138,
+          "submitted": 470
+        },
+        {
+          "year": 2019,
+          "accepted": 146,
+          "submitted": 490
+        },
+        {
+          "year": 2018,
+          "accepted": 147,
+          "submitted": 502
+        },
+        {
+          "year": 2017,
+          "accepted": 137,
+          "submitted": 459
+        },
+        {
+          "year": 2016,
+          "accepted": 146,
+          "submitted": 515
+        },
+        {
+          "year": 2015,
+          "accepted": 143,
+          "submitted": 507
+        },
+        {
+          "year": 2014,
+          "accepted": 136,
+          "submitted": 484
+        },
+        {
+          "year": 2013,
+          "accepted": 124,
+          "submitted": 422
+        }
+      ]
+    },
+    {
+      "acronym": "LICS",
+      "name": "ACM/IEEE Symposium on Logic in Computer Science",
+      "path": "th/LICS.json",
+      "years": [
+        {
+          "year": 2026,
+          "accepted": 82,
+          "submitted": 293,
+          "source": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.0/LIPIcs.LICS.2026.0.pdf#page=11.32"
+        },
+        {
+          "year": 2025,
+          "accepted": 66,
+          "submitted": 215,
+          "source": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11186295"
+        },
+        {
+          "year": 2024,
+          "accepted": 72,
+          "submitted": 236
+        },
+        {
+          "year": 2023,
+          "accepted": 63,
+          "submitted": 192
+        },
+        {
+          "year": 2022,
+          "accepted": 63,
+          "submitted": 181
+        },
+        {
+          "year": 2021,
+          "accepted": 91,
+          "submitted": 227
+        },
+        {
+          "year": 2020,
+          "accepted": 69,
+          "submitted": 174
+        },
+        {
+          "year": 2019,
+          "accepted": 60,
+          "submitted": 154
+        },
+        {
+          "year": 2018,
+          "accepted": 92,
+          "submitted": 217
+        },
+        {
+          "year": 2017,
+          "accepted": 89,
+          "submitted": 224
+        },
+        {
+          "year": 2016,
+          "accepted": 85,
+          "submitted": 191
+        },
+        {
+          "year": 2015,
+          "accepted": 61,
+          "submitted": 176
+        },
+        {
+          "year": 2014,
+          "accepted": 74,
+          "submitted": 212
+        },
+        {
+          "year": 2013,
+          "accepted": 57,
+          "submitted": 165
+        }
+      ]
+    },
+    {
+      "acronym": "SODA",
+      "name": "ACM-SIAM Symposium on Discrete Algorithms",
+      "path": "th/SODA.json",
+      "years": [
+        {
+          "year": 2026,
+          "accepted": 243,
+          "submitted": 809,
+          "source": "https://epubs.siam.org/doi/epdf/10.1137/1.9781611978971.fm"
+        },
+        {
+          "year": 2025,
+          "accepted": 192,
+          "submitted": 655
+        },
+        {
+          "year": 2024,
+          "accepted": 192,
+          "submitted": 652
+        },
+        {
+          "year": 2023,
+          "accepted": 190,
+          "submitted": 652
+        },
+        {
+          "year": 2022,
+          "accepted": 148,
+          "submitted": 491
+        },
+        {
+          "year": 2021,
+          "accepted": 180,
+          "submitted": 641
+        },
+        {
+          "year": 2020,
+          "accepted": 182,
+          "submitted": 589
+        },
+        {
+          "year": 2019,
+          "accepted": 184,
+          "submitted": 586
+        },
+        {
+          "year": 2018,
+          "accepted": 181,
+          "submitted": 547
+        },
+        {
+          "year": 2017,
+          "accepted": 181,
+          "submitted": 533
+        },
+        {
+          "year": 2016,
+          "accepted": 149,
+          "submitted": 527
+        },
+        {
+          "year": 2015,
+          "accepted": 137,
+          "submitted": 495
+        },
+        {
+          "year": 2014,
+          "accepted": 136,
+          "submitted": 485
+        },
+        {
+          "year": 2013,
+          "accepted": 135,
+          "submitted": 454
+        }
+      ]
+    },
+    {
+      "acronym": "STOC",
+      "name": "ACM Symposium on Theory of Computing",
+      "path": "th/STOC.json",
+      "years": [
+        {
+          "year": 2026,
+          "accepted": 211,
+          "submitted": 752,
+          "source": "https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3798129"
+        },
+        {
+          "year": 2025,
+          "accepted": 219,
+          "submitted": 735
+        },
+        {
+          "year": 2024,
+          "accepted": 188,
+          "submitted": 592
+        },
+        {
+          "year": 2023,
+          "accepted": 155,
+          "submitted": 480
+        },
+        {
+          "year": 2022,
+          "accepted": 135,
+          "submitted": 457
+        },
+        {
+          "year": 2021,
+          "accepted": 143,
+          "submitted": 498
+        },
+        {
+          "year": 2020,
+          "accepted": 113,
+          "submitted": 440
+        },
+        {
+          "year": 2019,
+          "accepted": 114,
+          "submitted": 424
+        },
+        {
+          "year": 2018,
+          "accepted": 111,
+          "submitted": 416
+        },
+        {
+          "year": 2017,
+          "accepted": 103,
+          "submitted": 422
+        },
+        {
+          "year": 2016,
+          "accepted": 92,
+          "submitted": 370
+        },
+        {
+          "year": 2015,
+          "accepted": 93,
+          "submitted": 347
+        },
+        {
+          "year": 2014,
+          "accepted": 91,
+          "submitted": 319
+        },
+        {
+          "year": 2013,
+          "accepted": 100,
+          "submitted": 360
+        }
+      ]
+    }
+  ]
+}

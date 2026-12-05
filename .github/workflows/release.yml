@@ -1,0 +1,52 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - 'v[0-9]*'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-${{ github.ref }}
+
+jobs:
+  release:
+    if: github.event.deleted == false
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Check that the tag is on main or master
+        run: |
+          if git merge-base --is-ancestor HEAD refs/remotes/origin/main 2>/dev/null ||
+             git merge-base --is-ancestor HEAD refs/remotes/origin/master 2>/dev/null; then
+            exit 0
+          fi
+          echo "::error::The tag must point to a commit on main or master."
+          exit 1
+
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+
+      - name: Build and test the release
+        env:
+          RELEASE_REPOSITORY_URL: ${{ github.server_url }}/${{ github.repository }}
+          RELEASE_TAG: ${{ github.ref_name }}
+        run: ./build.sh
+
+      - name: Publish the GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version="${GITHUB_REF_NAME#v}"
+          gh release create "$GITHUB_REF_NAME" \
+            "build/venue-ranking-${version}.xpi" build/update.json \
+            --repo "$GITHUB_REPOSITORY" --verify-tag --generate-notes

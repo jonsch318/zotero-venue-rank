@@ -1,0 +1,19 @@
+{
+	"manifest_version": 2,
+	"name": "Venue Ranking",
+	"version": "1.2.0",
+	"description": "Shows venue ratings, conference acceptance rates, and citation metrics.",
+	"homepage_url": "https://example.com/zotero-venue-ranking",
+	"icons": {
+		"48": "content/icons/venue-rank.svg",
+		"96": "content/icons/venue-rank.svg"
+	},
+	"applications": {
+		"zotero": {
+			"id": "venue-ranking@zotero.plugin",
+			"update_url": "https://example.com/zotero-venue-ranking/update.json",
+			"strict_min_version": "7.0",
+			"strict_max_version": "10.*"
+		}
+	}
+}

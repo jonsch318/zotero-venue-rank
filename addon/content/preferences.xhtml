@@ -1,0 +1,109 @@
+<vbox id="venue-ranking-prefpane"
+      xmlns="http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul"
+      xmlns:html="http://www.w3.org/1999/xhtml"
+      onload="Zotero.VenueRankingPrefs.init(this)">
+
+	<vbox class="main-section">
+		<groupbox>
+			<label><html:h2>Ranking sources</html:h2></label>
+			<checkbox data-venue-source="core" label="CORE — Computing Research and Education Association of Australasia"
+			          preference="extensions.venue-ranking.source.core"/>
+			<checkbox data-venue-source="ccf" label="CCF — China Computer Federation recommended list"
+			          preference="extensions.venue-ranking.source.ccf"/>
+			<checkbox data-venue-source="sjr" label="SJR — SCImago quartiles (journals, all disciplines)"
+			          preference="extensions.venue-ranking.source.sjr"/>
+			<checkbox data-venue-source="norwegian" label="Norwegian Register — publication levels for journals and series"
+			          preference="extensions.venue-ranking.source.norwegian"/>
+			<checkbox data-venue-source="accept" label="Acceptance rates — recorded CS conference editions"
+			          preference="extensions.venue-ranking.source.accept"/>
+			<html:div id="vr-data-info" class="vr-note"/>
+		</groupbox>
+
+		<groupbox>
+			<label><html:h2>Matching</html:h2></label>
+			<hbox align="center">
+				<label control="vr-strictness" value="Accept matches that are:"/>
+				<menulist id="vr-strictness" native="true"
+				          preference="extensions.venue-ranking.strictness">
+					<menupopup>
+						<menuitem value="strict" label="Exact only — ISSN or identical title"/>
+						<menuitem value="normal" label="Reliable — also acronyms and contained titles"/>
+						<menuitem value="loose" label="Generous — also approximate titles"/>
+					</menupopup>
+				</menulist>
+			</hbox>
+			<checkbox label="Mark approximate matches with a trailing ~"
+			          preference="extensions.venue-ranking.markApproximate"/>
+			<checkbox label="Search the journal list for conference papers and vice versa"
+			          preference="extensions.venue-ranking.crossKind"/>
+			<checkbox label="Show non-graded results (National, Unranked, …)"
+			          preference="extensions.venue-ranking.showNonRanked"/>
+		</groupbox>
+
+		<groupbox>
+			<label><html:h2>Tags and Extra field</html:h2></label>
+			<html:div class="vr-note">
+				Used by the Venue Ranking commands in the item context menu.
+				Placeholders: {source} {rank} {acronym} {venue} {kind}
+			</html:div>
+			<hbox align="center">
+				<label control="vr-tag-template" value="Tag format:"/>
+				<html:input type="text" id="vr-tag-template" class="vr-input"
+				            preference="extensions.venue-ranking.tagTemplate"/>
+			</hbox>
+			<hbox align="center">
+				<label control="vr-extra-template" value="Extra line format:"/>
+				<html:input type="text" id="vr-extra-template" class="vr-input"
+				            preference="extensions.venue-ranking.extraTemplate"/>
+			</hbox>
+			<checkbox label="Automatically tag new items as they are added to the library"
+			          preference="extensions.venue-ranking.autoTag"/>
+		</groupbox>
+
+		<groupbox>
+			<label><html:h2>Citation impact (online)</html:h2></label>
+			<html:div class="vr-note">
+				Paper citations and author h-indices come from OpenAlex and cannot be
+				bundled, so they are fetched on demand. Each lookup sends that item's
+				DOI — or its title, when there is no DOI — to openalex.org. Results are
+				cached in your Zotero data directory.
+			</html:div>
+			<checkbox label="Enable citation lookups"
+			          preference="extensions.venue-ranking.online.enabled"/>
+			<checkbox label="Look up automatically when an item is selected"
+			          preference="extensions.venue-ranking.online.autoLookup"/>
+			<hbox align="center">
+				<label control="vr-mailto" value="Contact e-mail (optional):"/>
+				<html:input type="text" id="vr-mailto" class="vr-input"
+				            placeholder="you@example.org"
+				            preference="extensions.venue-ranking.online.mailto"/>
+			</hbox>
+			<html:div class="vr-note">
+				OpenAlex offers a faster request pool to clients that identify
+				themselves this way. It is sent to openalex.org and nowhere else.
+			</html:div>
+		</groupbox>
+
+		<groupbox>
+			<label><html:h2>Try a venue name</html:h2></label>
+			<html:div class="vr-note">
+				Paste a conference or journal name to see how it would be matched.
+			</html:div>
+			<hbox align="center">
+				<html:input type="text" id="vr-test-input" class="vr-input" style="flex: 1;"
+				            placeholder="Proceedings of the 44th International Conference on Software Engineering"/>
+				<button id="vr-test-button" label="Look up"
+				        oncommand="Zotero.VenueRankingPrefs.lookup()"/>
+			</hbox>
+			<html:div id="vr-test-result"/>
+		</groupbox>
+	</vbox>
+
+	<html:style>
+		#venue-ranking-prefpane .vr-note { opacity: .75; font-size: .92em; margin: 2px 0 6px; white-space: pre-wrap; }
+		#venue-ranking-prefpane .vr-input { flex: 1; min-width: 12em; }
+		#venue-ranking-prefpane #vr-test-result { margin-top: 8px; }
+		#venue-ranking-prefpane #vr-test-result div { padding: 1px 0; }
+		#venue-ranking-prefpane #vr-test-result .vr-hit-none { opacity: .6; }
+	</html:style>
+</vbox>
