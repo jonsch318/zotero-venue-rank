@@ -6,7 +6,6 @@ cd "$(dirname "$0")"
 VERSION=$(node -p "require('./addon/manifest.json').version")
 output_dir=build
 package_name=venue-ranking
-data_args=()
 
 check_release_data() {
   git ls-files -z -- data-sources addon/data build | node tools/release-data.js
@@ -21,7 +20,6 @@ case "${1:-}" in
   --local-data)
     output_dir=build/local
     package_name=venue-ranking-local
-    data_args=(--local-data)
     ;;
   *) echo "Usage: $0 [--local-data|--check-release-data]" >&2; exit 1 ;;
 esac
@@ -44,26 +42,30 @@ fi
 echo "==> checking manifest"
 node tools/check-manifest.js
 
+if [[ "$output_dir" == build/local ]]; then
+  echo "==> setting up local data"
+  ./setup-rankings.sh --missing-only
+fi
+
 mkdir -p "$output_dir"
 stage=$(mktemp -d build/package.XXXXXX)
 trap 'rm -rf -- "$stage"' EXIT
 export VENUE_RANKING_DATA_FILE="$PWD/$stage/data/rankings.js"
 
-echo "==> compiling ranking data"
-node tools/build-data.js "${data_args[@]}"
+echo "==> compiling bundled ranking data"
+node tools/build-data.js
 
 echo "==> running matcher tests"
 node tools/test-matching.js
 
 echo "==> running plugin smoke tests"
 node tools/test-plugin.js | tail -3
+node tools/test-data-loading.js
 
 echo "==> packaging"
 cp -R addon/content addon/locale "$stage/"
 cp addon/bootstrap.js addon/manifest.json addon/prefs.js addon/DATA-LICENSES.md LICENSE "$stage/"
-if [[ "$output_dir" == build ]]; then
-  node tools/release-data.js "$VENUE_RANKING_DATA_FILE"
-fi
+node tools/release-data.js "$VENUE_RANKING_DATA_FILE"
 
 node -e '
 const fs = require("fs");

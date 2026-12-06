@@ -1,31 +1,103 @@
-# Additional venue data sources
+# Ranking data and licenses
 
-## Included in public builds
+The plugin’s MIT license covers its code. Ranked lists and compiled datasets can have separate copyright or database rights, even when their websites offer free downloads. The public add-on bundles data whose terms allow us to redistribute the version we compile.
 
-- **Norwegian Register for Scientific Journals, Series and Publishers (NPI).** HK-dir's live UTF-8, semicolon-delimited CSV includes print and electronic ISSNs, a register ID, a scientific field and year-specific levels. The bundled 2026 snapshot contains 35,503 journals and series with levels 0, 1, 2 or X. Levels 2 and 1 designate approved channels. Level 0 indicates a channel that was assessed and declined, and Level X indicates a channel under discussion. The export page links to the Norwegian Licence for Open Government Data (NLOD) 2.0. Cite the register and the level year. [Official export instructions](https://kanalregister.hkdir.no/en/informasjonsartikler/download-current-list) · [Direct journals and series CSV](https://kanalregister.hkdir.no/publiseringskanaler/csvliste/tidsskrift?request_locale=en) · [Register level definitions](https://kanalregister.hkdir.no/en/sok?option=journals) · [NLOD 2.0](https://data.norge.no/nlod/en/2.0) · [Bundled dataset credits](addon/DATA-LICENSES.md)
-- **OpenAccept Metadata.** The public build uses the primary-track counts for 98 conference series and 1,195 editions. Each edition links to the cited evidence where available, or to the pinned OpenAccept record. The adapted data is licensed under CC BY-SA 4.0. [Pinned source](https://github.com/OpenAccept/openaccept-metadata/tree/e54206c8f83a9cdabbd1d2fbe90278d5b772c913) · [Archive](https://codeload.github.com/OpenAccept/openaccept-metadata/zip/e54206c8f83a9cdabbd1d2fbe90278d5b772c913) · [Dataset license](https://github.com/OpenAccept/openaccept-metadata/blob/e54206c8f83a9cdabbd1d2fbe90278d5b772c913/LICENSE)
+## Included in the public build
 
-The [build configuration](build-config.js) lists every input filename and its `public` and `local` switches. Public builds check redistribution permission and inspect the ranking index staged for the `.xpi`. GitHub Releases also check Git's index. Run `./build.sh --check-release-data` to check tracked files before committing a source change. Confirm the publisher's reuse terms, add attribution, and update the `.gitignore` allowlist before adding a public snapshot.
+| Source | What you see in Zotero | License and credit |
+| --- | --- | --- |
+| Norwegian Register (NPI) | The Norwegian publication level for a journal or series. Levels 1 and 2 are approved, 0 is assessed and declined, and X is under discussion. | Norwegian Directorate for Higher Education and Skills (HK-dir), under [NLOD 2.0](https://data.norge.no/nlod/en/2.0). [Official export](https://kanalregister.hkdir.no/en/informasjonsartikler/download-current-list) |
+| OpenAccept | Conference acceptance percentages by year, with accepted and submitted paper counts for the main track and links to the evidence. | OpenAccept contributors, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). [Source snapshot](https://github.com/OpenAccept/openaccept-metadata/tree/e54206c8f83a9cdabbd1d2fbe90278d5b772c913) |
 
-## Local data
+The add-on includes [dataset credits](addon/DATA-LICENSES.md) and project-maintained venue aliases so titles and acronyms can match the same venue.
 
-Put exports you are entitled to use in `data-sources/`. Run `./build.sh --local-data` and install `build/local/venue-ranking-local-<version>.xpi`. Zotero lists it as **Venue Ranking (Local Data)** under the same add-on ID as the public build. The build reports missing enabled ranking inputs. To intentionally omit a dataset, set its `local` flag to `false` in [build-config.js](build-config.js). Git ignores local inputs and generated packages. `./tools/fetch-sources.sh` refreshes the public snapshots. Use `./tools/fetch-sources.sh --local-data` for the extra sources where their downloads are available.
+## Add more rankings
 
-- **CORE/ICORE** (`core-conferences.csv`, `core-journals.csv`) and **CCF** (`ccf-catalog.json`) publish their rankings online. The project's public list does not include extracts from either catalogue because redistribution permission was not established. [CORE portal](https://portal.core.edu.au/) · [CCF catalogue](https://www.ccf.org.cn/Academic_Evaluation/By_category/)
-- **SCImago** (`scimagojr 2025.csv`) provides a CSV export. Its legal notice requires prior written authorization for redistribution. [CSV instructions](https://www.scimagojr.com/help.php) · [Legal notice](https://www.scimagojr.com/legal-notice.php)
-- **csconferences** (`csconferences.csv`) identifies its license as CC BY-NC-ND 4.0. The plugin's merge and repackaging are outside the public build. [Project license](https://github.com/emeryberger/csconferences#readme)
-- **ccf-deadlines** (`ccf-deadlines.json`, `ccf-accept-rates.json`) uses MIT for its repository. The local snapshots include third-party ranking fields and compiled statistics, so they stay outside the release allowlist. [Project license](https://github.com/ccfddl/ccf-deadlines/blob/main/LICENSE)
+Run the standalone setup script with Bash, `curl` and Python 3 available.
 
-## Other conference acceptance-rate sources reviewed
+```sh
+./setup-rankings.sh
+```
 
-- **EVENTSKG 3.0.** The authors describe 2,531 editions of 75 series and offer CSV and linked data under CC BY 4.0. Acceptance and submission counts can refer to different track populations, and the release lacks a field to distinguish them. Its historical editions are useful leads for individually verified additions. [Dataset documentation](https://saidfathalla.github.io/EVENTSKG-Dataset/) · [Release DOI](https://doi.org/10.5281/zenodo.23806362) · [Authors' data limitations](https://www.semantic-web-journal.net/system/files/swj4171.pdf#page=9)
-- **CS Conf Stats.** Provides completed records and provenance for submission and acceptance counts, with explicit policies for track scope, source confidence, conflicting counts and rolling review. No dataset redistribution license was identified in the project documentation reviewed. [Maintainer repository and collection policy](https://github.com/Xovee/cs-conf-stats)
-- **Organizers' statistics.** Some conferences provide edition-level counts directly. For example, JCDL reports full and short papers separately. RecSys publishes a long-paper statistics table and CUI offers a CSV of its own statistics. These sources can support corrections and additions for individual series. [JCDL past conferences](https://www.jcdl.hosting.acm.org/past_conferences.php) · [RecSys submission statistics](https://recsys.acm.org/statistics/) · [CUI conference statistics](https://mail.cui.hosting.acm.org/community/conference/statistics/)
+The [script](setup-rankings.sh) downloads and catalogs the available sources. Restart Zotero to load them. Run the same command to refresh the downloads. If you have a SCImago export, pass it with `--scimago "/path/to/scimagojr 2025.csv"`. Use `--offline` to update the catalog from files already on disk.
 
-## Other journal rankings and metrics reviewed
+| Source | What it adds | How to get it |
+| --- | --- | --- |
+| ICORE / CORE | Letter grades for computing conferences and journals. | Downloaded from the [CORE portal](https://portal.core.edu.au/). |
+| CCF | A, B and C grades for computing journals and conferences. | Downloaded as a [structured extract](https://github.com/0xca1x/ccf-catalog-analysis) of the [CCF catalogue](https://www.ccf.org.cn/Academic_Evaluation/By_category/). |
+| ccf-deadlines and csconferences | Additional conference acceptance histories. ccf-deadlines also helps match conference acronyms. | Downloaded from [ccf-deadlines](https://github.com/ccfddl/ccf-deadlines) and [csconferences](https://github.com/emeryberger/csconferences). |
+| SCImago (SJR) | Journal quartiles and SJR scores. | Use **Download data** on [SCImago](https://www.scimagojr.com/journalrank.php) and pass the CSV to the script. The generated catalog uses the newest available year. |
 
-- **Finland's Publication Forum (JUFO).** The official portal covers journals, series, conferences and book publishers and exports search results to CSV. CSC also documents a JSON API. The classification is edition-specific and level 3 is being retired from the updated classification. No redistribution license for the export was identified in the sources reviewed. [Portal and CSV export](https://www.tsv.fi/en/assessment-and-openness/assessment-of-publication-channels/jufo-portal) · [API documentation](https://wiki.eduuni.fi/pages/viewpage.action?pageId=867828132) · [Classification update](https://julkaisufoorumi.fi/sites/default/files/2025-11/Meeting%20minutes%20Panel%201_0.pdf#page=2)
-- **OpenJournalRank.** Release 2025.2 ranks 21,493 eligible journals in the CWTS Core population using field-normalized citation impact from a frozen OpenAlex snapshot. The publisher explicitly licenses release data under CC BY 4.0. A documented bulk download was not identified in the pages reviewed. [Ranking and coverage](https://openjournalrank.com/en/rankings/2025/) · [Methodology and license](https://openjournalrank.com/en/methodology/)
-- **CWTS Journal Indicators.** Leiden University's Excel download gives Scopus-derived SNIP and IPP scores, plus stability intervals. No redistribution license was identified on the download and methodology pages. [Download](https://www.journalindicators.com/downloads) · [Methodology](https://www.journalindicators.com/methodology)
-- **ABDC Journal Quality List.** The Australian Business Deans Council provides the 2025 business-journal list and historical editions in one workbook. Its download page says other searchable tools are unauthorized. [Official list and terms](https://abdc.edu.au/abdc-journal-quality-list/)
-- **CAPES Qualis Periódicos.** Brazil's list is tied to graduate-program evaluation for publications in specific periods. CAPES ended its use after the 2021–2024 evaluation and directs readers to the Sucupira portal for the historical classification. [CAPES explanation](https://www.gov.br/capes/pt-br/assuntos/noticias/sobre-o-qualis-periodicos-na-avaliacao-quadrienal-2021-2024) · [Sucupira portal](https://sucupira.capes.gov.br/avaliacao-quadrienal/qualis-periodico)
+Redistribution rights have not been established for the CORE and CCF extracts or the third-party data in ccf-deadlines. csconferences uses CC BY-NC-ND 4.0. SCImago’s terms require written permission for redistribution. Use these sources locally under their respective terms. [csconferences license](https://github.com/emeryberger/csconferences#readme) · [SCImago terms](https://www.scimagojr.com/legal-notice.php)
+
+## Local files
+
+The default layout contains the catalog and individual source files.
+
+```text
+~/.local/share/zotero-venue-rank/
+├── data-sources.yaml
+└── data-sources/
+    ├── core-conferences.csv
+    ├── ccf-catalog.json
+    └── other source files
+```
+
+An absolute `XDG_DATA_HOME` overrides `~/.local/share`. The setup script generates the catalog from the source filenames it recognizes. Each entry identifies a source and the path to its file.
+
+```yaml
+coreConferences: "data-sources/core-conferences.csv"
+ccfCatalog: "data-sources/ccf-catalog.json"
+sjr: "data-sources/scimagojr 2025.csv"
+```
+
+Zotero reads only the local files listed in the catalog and builds its lookup indexes in memory at startup. The Norwegian Register and OpenAccept are available from the bundled data.
+
+## Custom source files
+
+Convert your data to one of the formats below, save it as UTF-8 directly under `data-sources/`, and add one entry for its source key in `data-sources.yaml`. Restart Zotero. Each key selects a parser and accepts one file. To keep the current records for that key, merge them into your custom file before pointing the catalog at it. The ranking and source labels follow the format you choose.
+
+| Catalog key | File schema |
+| --- | --- |
+| `coreConferences` | Comma-separated CSV without a header. The first five fields are `id,title,acronym,source,rank` in that order. `source` is the edition label. Extra fields are ignored. |
+| `coreJournals` | Comma-separated CSV with `title` and `rank` headers, plus optional `source` for the edition and one column per ISSN named `ISSN1`, `ISSN2`, and so on. |
+| `ccfCatalog` | JSON array of records with `full_name`, `rank`, and `type`. Use `期刊` for journals and `会议` for conferences. Optional `abbr` provides an acronym and `url` links to the venue. |
+| `sjr` | Semicolon-separated CSV with `Title` and `SJR Best Quartile` headers. Optional headers are `Type`, `Issn`, and `SJR`. Use quartiles `Q1` through `Q4`. Multiple ISSNs can go in a comma-separated cell. |
+| `norwegian` | Semicolon-separated CSV with `journal_id`, `Original Title`, `International Title`, `Print ISSN`, `Online ISSN`, `NPI Scientific Field`, `Conference Proceedings`, and a year header such as `Level 2026`. Each ranked row needs a title, an ISSN, and a level of `0`, `1`, `2`, or `X`. |
+| `csconferences` | Comma-separated CSV with `Conference` (acronym), `Year`, `Accepted`, and `Submitted` headers. The optional `Source` column holds an evidence URL. |
+| `ccfAcceptance` | JSON array of objects with `acronym`, an optional `name`, and a `years` array. Each year record has numeric `year`, `accepted`, and `submitted` fields and an optional `source` URL. |
+| `openAccept` | JSON object with `revision` (the upstream commit) and a `venues` array. Each venue has `acronym`, `name`, `path` (relative to that revision), and `years` in the same format as `ccfAcceptance`. |
+| `ccfAcronyms` | JSON array of objects with `acronym` and either `name` or `dblp` (the DBLP venue key). This fills missing acronyms in `ccfCatalog`. |
+| `aliases` | JSON object with an `aliases` array. Each entry has an `acronym` and a `titles` array of alternate title strings. |
+
+For example, point the catalog at a custom journal list and a set of conference acceptance counts.
+
+```yaml
+coreJournals: "data-sources/my-journals.csv"
+ccfAcceptance: "data-sources/my-acceptance.json"
+```
+
+`my-journals.csv`
+
+```csv
+title,rank,source,ISSN1
+Example Journal,A,My 2026 list,1234-5679
+```
+
+`my-acceptance.json`
+
+```json
+[
+  {
+    "acronym": "EXCONF",
+    "name": "Example Conference",
+    "years": [
+      { "year": 2025, "accepted": 40, "submitted": 200, "source": "https://example.org/stats" }
+    ]
+  }
+]
+```
+
+Acceptance rates are calculated from integer counts with `1 ≤ accepted ≤ submitted`. If multiple sources have counts for the same conference and year, Zotero uses `ccfAcceptance` first, then `csconferences`, then `openAccept`.
+
+Adding a separate source label or a new file format requires registering a source key and implementing its parser. [Catalog loader](addon/content/data-catalog.js) · [Data compiler](addon/content/data-compiler.js)

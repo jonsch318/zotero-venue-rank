@@ -46,7 +46,8 @@ Zotero.VenueRankingPrefs = {
 			lines.push(`${s.label}: ${s.conf.e.length} conferences (${s.confEdition})`
 				+ `, ${s.journal.e.length} journals (${s.journalEdition})`);
 		}
-		lines.push(`Compiled ${data.meta.built}.`);
+		let origin = data.meta.profile === "local" ? "Local data" : "Bundled data";
+		lines.push(`${origin}, compiled ${data.meta.built}.`);
 		node.textContent = lines.join("\n");
 	},
 

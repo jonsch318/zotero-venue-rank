@@ -4,8 +4,11 @@
 var VenueNormalize;
 var VenueMatcher;
 var VenueRankingData;
+var VenueDataCatalog;
+var VenueDataCompiler;
 var VenueImpact;
 var VenueRanking;
+let startupToken;
 
 function log(msg) {
 	Zotero.debug("Venue Ranking: " + msg);
@@ -17,10 +20,24 @@ function install() {
 
 async function startup({ id, version, rootURI }) {
 	log("starting " + version);
+	const token = startupToken = {};
 
+	Services.scriptloader.loadSubScript(rootURI + "content/data-catalog.js");
 	Services.scriptloader.loadSubScript(rootURI + "content/normalize.js");
-	Services.scriptloader.loadSubScript(rootURI + "content/matcher.js");
 	Services.scriptloader.loadSubScript(rootURI + "data/rankings.js");
+	try {
+		const files = await VenueDataCatalog.load(log);
+		if (startupToken !== token) return;
+		if (Object.keys(files).length) {
+			Services.scriptloader.loadSubScript(rootURI + "content/data-compiler.js");
+			VenueRankingData = VenueDataCompiler.compile(files, { bundled: VenueRankingData, log });
+		}
+	}
+	catch (error) {
+		log("Could not load local rankings. Using bundled rankings. " + error.message);
+	}
+	if (startupToken !== token) return;
+	Services.scriptloader.loadSubScript(rootURI + "content/matcher.js");
 	Services.scriptloader.loadSubScript(rootURI + "content/impact.js");
 	Services.scriptloader.loadSubScript(rootURI + "content/plugin.js");
 
@@ -39,6 +56,7 @@ function onMainWindowUnload({ window }) {
 
 function shutdown() {
 	log("shutting down");
+	startupToken = undefined;
 	if (VenueRanking) {
 		VenueRanking.removeFromAllWindows();
 		VenueRanking.shutdown();
@@ -48,6 +66,8 @@ function shutdown() {
 	VenueMatcher = undefined;
 	VenueNormalize = undefined;
 	VenueRankingData = undefined;
+	VenueDataCatalog = undefined;
+	VenueDataCompiler = undefined;
 }
 
 function uninstall() {

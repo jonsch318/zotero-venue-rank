@@ -25,12 +25,13 @@ function checkTrackedData() {
 }
 
 function checkBuiltData(filename) {
-	const { meta, sources: built } = require(path.resolve(filename));
+	const { meta, sources: built, localSupport } = require(path.resolve(filename));
 	const allowed = publicInputs();
 	const files = new Set(allowed.map(source => source.file));
 	const ids = new Set(allowed.map(source => source.source).filter(Boolean));
 	const acceptance = new Set(allowed.map(source => source.dataset).filter(Boolean));
 	if (meta.profile !== "public" || meta.inputs.some(file => !files.has(file))
+		|| Object.values(localSupport || {}).some(input => !files.has(input.filename))
 		|| Object.keys(built).some(id => !ids.has(id))
 		|| built.accept?.histories.some(rows => rows.some(row => !acceptance.has(row.dataset)))) {
 		throw new Error("The ranked data in this package does not match the public build configuration.");

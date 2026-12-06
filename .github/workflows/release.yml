@@ -48,5 +48,5 @@ jobs:
         run: |
           version="${GITHUB_REF_NAME#v}"
           gh release create "$GITHUB_REF_NAME" \
-            "build/venue-ranking-${version}.xpi" build/update.json \
+            "build/venue-ranking-${version}.xpi" build/update.json setup-rankings.sh \
             --repo "$GITHUB_REPOSITORY" --verify-tag --generate-notes

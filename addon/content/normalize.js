@@ -69,8 +69,7 @@ var VenueNormalize = (function () {
 		}
 		// Drop "(ICSE 2021)" / "[Workshop]" groups, as long as text remains.
 		let stripped = raw.replace(/[([][^)\]]{0,240}[)\]]/g, " ").trim();
-		if (basic(stripped).split(" ").filter(Boolean).length >= 1) raw = stripped;
-		let full = basic(raw);
+		let full = basic(stripped) || basic(raw);
 		let s = full;
 		let prev = null;
 		while (s && s !== prev) {
