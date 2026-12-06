@@ -13,13 +13,9 @@ The add-on includes [dataset credits](addon/DATA-LICENSES.md) and project-mainta
 
 ## Add more rankings
 
-Run the standalone setup script with Bash, `curl` and Python 3 available.
+Run the standalone setup script with Python 3.9 or later. Use `python3 setup-rankings.py` on macOS or Linux and `py -3 setup-rankings.py` on Windows. [Setup script](setup-rankings.py)
 
-```sh
-./setup-rankings.sh
-```
-
-The [script](setup-rankings.sh) downloads and catalogs the available sources. Restart Zotero to load them. Run the same command to refresh the downloads. If you have a SCImago export, pass it with `--scimago "/path/to/scimagojr 2025.csv"`. Use `--offline` to update the catalog from files already on disk.
+The script downloads and catalogs the available sources. Restart Zotero to load them. Run the same command to refresh the downloads. If you have a SCImago export, pass it with `--scimago "path/to/scimagojr 2025.csv"`. Use `--offline` to update the catalog from files already on disk.
 
 | Source | What it adds | How to get it |
 | --- | --- | --- |
@@ -32,10 +28,18 @@ Redistribution rights have not been established for the CORE and CCF extracts or
 
 ## Local files
 
-The default layout contains the catalog and individual source files.
+The default user data folder depends on your operating system.
+
+| Operating system | User data folder |
+| --- | --- |
+| Windows | `%LOCALAPPDATA%\zotero-venue-rank` |
+| macOS | `~/Library/Application Support/zotero-venue-rank/` |
+| Linux | `~/.local/share/zotero-venue-rank/` |
+
+An absolute `XDG_DATA_HOME` overrides the base directory on all three platforms. The folder layout is the same on each.
 
 ```text
-~/.local/share/zotero-venue-rank/
+zotero-venue-rank/
 ├── data-sources.yaml
 └── data-sources/
     ├── core-conferences.csv
@@ -43,7 +47,9 @@ The default layout contains the catalog and individual source files.
     └── other source files
 ```
 
-An absolute `XDG_DATA_HOME` overrides `~/.local/share`. The setup script generates the catalog from the source filenames it recognizes. Each entry identifies a source and the path to its file.
+To move custom rankings between computers, copy both `data-sources.yaml` and `data-sources/` into the destination user data folder. Keep forward slashes in the catalog paths. On Windows and macOS, the setup script also imports files from the previous `~/.local/share/zotero-venue-rank/` location when setting up the native folder for the first time.
+
+Each catalog entry identifies a source and the path to its file.
 
 ```yaml
 coreConferences: "data-sources/core-conferences.csv"

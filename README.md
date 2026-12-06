@@ -10,19 +10,26 @@ Optional citation counts and author h-indices come from OpenAlex. Lookups are of
 
 ### Local rankings
 
-Run this with Bash, `curl`, and Python 3 to add CORE, CCF, and more conference acceptance rates.
+The setup script adds CORE, CCF, and more conference acceptance rates. It needs Python 3.9 or later. On macOS or Linux, run:
 
 ```sh
 curl -fsSL https://github.com/jonsch318/zotero-venue-rank/releases/latest/download/setup-rankings.sh | bash
 ```
 
-For SCImago, select a year on the Journal Rankings page and click **Download data**. Save the CSV as `scimagojr YYYY.csv`, using the year you selected. To import it, append `-s -- --scimago "/path/to/scimagojr 2025.csv"` after `bash`. [SCImago Journal Rankings](https://www.scimagojr.com/journalrank.php) · [Setup script](setup-rankings.sh)
+On Windows, run these commands in PowerShell.
 
-The script saves the CSV and JSON files under `~/.local/share/zotero-venue-rank/data-sources/` and lists them in `data-sources.yaml`. Zotero builds its lookup index in memory at startup. Run the script again to refresh the files, then restart Zotero. [Data setup and licenses](DATA-SOURCES.md#add-more-rankings)
+```powershell
+Invoke-WebRequest -UseBasicParsing 'https://github.com/jonsch318/zotero-venue-rank/releases/latest/download/setup-rankings.py' -OutFile setup-rankings.py
+py -3 .\setup-rankings.py
+```
+
+For SCImago, select a year and click **Download data**. Save the export as `scimagojr YYYY.csv` using the selected year. Pass `--scimago "path/to/scimagojr 2025.csv"` to the Python script, or append `-s -- --scimago "path/to/scimagojr 2025.csv"` after `bash` in the macOS and Linux command. [SCImago Journal Rankings](https://www.scimagojr.com/journalrank.php)
+
+The script saves the source files and `data-sources.yaml` in the [user data folder for your OS](DATA-SOURCES.md#local-files). Run the same setup command to refresh the files, then restart Zotero.
 
 ## Build and release
 
-Run `./build.sh` with Node.js and `zip` installed. It builds the index from the bundled data, runs the tests, and writes the `.xpi` to `build/`.
+With Node.js and Python installed, run `python3 build.py` on macOS or Linux, or `py -3 build.py` on Windows. The build runs the tests and writes the same cross-platform `.xpi` to `build/`.
 
 To release, update the version in `addon/manifest.json` and push a matching tag such as `v1.3.0` on a commit in `main` or `master`. GitHub Actions checks the data allowlist, runs the tests, and publishes the `.xpi` and Zotero update feed.
 

@@ -10,21 +10,21 @@ const { version } = require("../addon/manifest.json");
 
 const addon = path.join(__dirname, "..", "addon");
 const bundledFile = process.env.VENUE_RANKING_DATA_FILE || path.join(addon, "data", "rankings.js");
-const root = "/data/zotero-venue-rank";
-const catalogFile = root + "/data-sources.yaml";
-const sjrFile = root + "/data-sources/scimagojr 2025.csv";
-const coreFile = root + "/data-sources/custom.csv";
-
-async function check({ catalog, rank, expectedRank, xdg = "/data" }) {
-	const catalogPath = xdg === "/data" ? catalogFile : "/home/user/.local/share/zotero-venue-rank/data-sources.yaml";
+async function check({ catalog, rank, expectedRank, xdg = "/data", os = "Linux",
+	home = "/home/user", localAppData = "", base = "/data", legacyFallback = false }) {
+	const paths = os === "WINNT" ? path.win32 : path.posix;
+	const root = paths.join(base, "zotero-venue-rank");
+	const catalogPath = paths.join(root, "data-sources.yaml");
+	const sjrFile = paths.join(root, "data-sources", "scimagojr 2025.csv");
+	const coreFile = paths.join(root, "data-sources", "custom.csv");
 	const reads = [];
 	let matcher;
 	const sandbox = vm.createContext({
-		PathUtils: { join: path.posix.join },
+		PathUtils: { join: paths.join },
 		IOUtils: {
 			async exists(file) {
-				assert.equal(file, catalogPath);
-				return catalog !== undefined;
+				reads.push(file);
+				return file === catalogPath && catalog !== undefined;
 			},
 			async readUTF8(file) {
 				reads.push(file);
@@ -37,8 +37,9 @@ async function check({ catalog, rank, expectedRank, xdg = "/data" }) {
 		Zotero: { debug() {} },
 		Components: { interfaces: { nsIFile: {} } },
 		Services: {
-			env: { get: () => xdg },
-			dirsvc: { get: () => ({ path: "/home/user" }) },
+			appinfo: { OS: os },
+			env: { get: name => ({ XDG_DATA_HOME: xdg, LOCALAPPDATA: localAppData })[name] },
+			dirsvc: { get: () => ({ path: home }) },
 			scriptloader: {
 				loadSubScript(uri) {
 					const file = uri.replace(/^test:\//, "");
@@ -60,6 +61,8 @@ async function check({ catalog, rank, expectedRank, xdg = "/data" }) {
 	});
 	vm.runInContext(fs.readFileSync(path.join(addon, "bootstrap.js"), "utf8"), sandbox);
 	await sandbox.startup({ rootURI: "test:/", version });
+	assert(reads.includes(catalogPath));
+	if (legacyFallback) assert(reads.includes(paths.join(home, "Library", "Application Support", "zotero-venue-rank", "data-sources.yaml")));
 	assert.equal(matcher.data.meta.profile, expectedRank ? "local" : "public");
 	if (expectedRank) {
 		const match = matcher.match({ kind: "journal", venues: ["Nature"], sources: ["sjr"] });
@@ -75,10 +78,19 @@ async function check({ catalog, rank, expectedRank, xdg = "/data" }) {
 
 async function main() {
 	const catalog = '# Local rankings\nsjr: "data-sources/scimagojr 2025.csv"\ncoreConferences: data-sources/custom.csv\n';
-	await check({ xdg: "" });
+	await check({ xdg: "", base: "/home/user/.local/share" });
 	await check({ catalog: "sjr: ../other.csv" });
 	await check({ catalog, rank: "Q1", expectedRank: "Q1" });
 	await check({ catalog, rank: "Q2", expectedRank: "Q2" });
+	const local = { catalog, rank: "Q1", expectedRank: "Q1", xdg: "" };
+	await check({ ...local, os: "Darwin", base: "/home/user/Library/Application Support" });
+	await check({ ...local, os: "Darwin", base: "/home/user/.local/share", legacyFallback: true });
+	await check({ ...local, os: "WINNT", home: "C:\\Users\\Test User",
+		localAppData: "D:\\App Data", base: "D:\\App Data" });
+	await check({ ...local, os: "WINNT", home: "C:\\Users\\Test User",
+		base: "C:\\Users\\Test User\\AppData\\Local" });
+	await check({ ...local, os: "WINNT", home: "C:\\Users\\Test User",
+		xdg: "D:\\Custom Venue Data", base: "D:\\Custom Venue Data" });
 	console.log("Ranking source catalog and startup fallback checks passed");
 }
 
