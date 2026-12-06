@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /*
- * Compiles the raw ranking sources in data-sources/ into addon/data/rankings.js,
- * a pre-indexed lookup table loaded by the plugin at startup.
+ * Compiles the raw ranking sources in data-sources/ into the lookup table
+ * loaded by the plugin at startup. Standalone runs write addon/data/rankings.js.
  *
  *   node tools/build-data.js
  */
@@ -15,17 +15,27 @@ const { publicInputs } = require("./release-data.js");
 
 const ROOT = path.join(__dirname, "..");
 const SRC = path.join(ROOT, "data-sources");
-const OUT = path.join(ROOT, "addon", "data", "rankings.js");
+const OUT = process.env.VENUE_RANKING_DATA_FILE || path.join(ROOT, "addon", "data", "rankings.js");
 const profile = process.argv.includes("--local-data") ? "local" : "public";
 const inputs = new Set();
 if (profile === "public") publicInputs();
+else {
+	const missing = Object.values(config)
+		.filter(source => source.local && source.source && !fs.existsSync(path.join(SRC, source.file)))
+		.map(source => source.file);
+	if (missing.length) {
+		console.error("Missing local data inputs in data-sources/:\n  " + missing.join("\n  "));
+		console.error("See DATA-SOURCES.md for downloads or set local: false for inputs you want to omit in build-config.js.");
+		process.exit(1);
+	}
+}
 
 function sourceFile(id) {
 	let source = config[id];
 	if (!source?.[profile]) return null;
 	let file = path.join(SRC, source.file);
 	if (!fs.existsSync(file)) {
-		if (profile === "public") throw new Error("Missing public data source: " + source.file);
+		if (profile === "public" || source.source) throw new Error(`Missing ${profile} data source: ${source.file}`);
 		return null;
 	}
 	inputs.add(source.file);

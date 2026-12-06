@@ -2,7 +2,7 @@
 /* Matching regression harness: node tools/test-matching.js [--all] */
 "use strict";
 const VenueMatcher = require("../addon/content/matcher.js");
-const data = require("../addon/data/rankings.js");
+const data = require(process.env.VENUE_RANKING_DATA_FILE || "../addon/data/rankings.js");
 const m = VenueMatcher.create(data);
 
 // [itemKind, venue, ISSN, expected CORE rank, expected SJR quartile, needs curated aliases]

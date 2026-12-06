@@ -269,9 +269,11 @@ const sandbox = vm.createContext({
 	PathUtils: { join: (...parts) => parts.join("/") }
 });
 
+const rankingsFile = process.env.VENUE_RANKING_DATA_FILE || path.join(ROOT, "data/rankings.js");
 for (let file of ["content/normalize.js", "content/matcher.js", "data/rankings.js",
 		"content/impact.js", "content/plugin.js"]) {
-	vm.runInContext(fs.readFileSync(path.join(ROOT, file), "utf8"), sandbox, { filename: file });
+	let filename = file === "data/rankings.js" ? rankingsFile : path.join(ROOT, file);
+	vm.runInContext(fs.readFileSync(filename, "utf8"), sandbox, { filename: file });
 }
 const VR = sandbox.VenueRanking;
 const IMPACT = sandbox.VenueImpact;

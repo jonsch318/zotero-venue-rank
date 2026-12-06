@@ -9,7 +9,7 @@ The [build configuration](build-config.js) lists every input filename and its `p
 
 ## Local data
 
-Put exports you are entitled to use in `data-sources/`. Run `./build.sh --local-data` to build an add-on for your own use in `build/local/`. Git ignores these inputs and the generated packages. `./tools/fetch-sources.sh` refreshes the public snapshots. Use `./tools/fetch-sources.sh --local-data` for the extra sources where their downloads are available.
+Put exports you are entitled to use in `data-sources/`. Run `./build.sh --local-data` and install `build/local/venue-ranking-local-<version>.xpi`. Zotero lists it as **Venue Ranking (Local Data)** under the same add-on ID as the public build. The build reports missing enabled ranking inputs. To intentionally omit a dataset, set its `local` flag to `false` in [build-config.js](build-config.js). Git ignores local inputs and generated packages. `./tools/fetch-sources.sh` refreshes the public snapshots. Use `./tools/fetch-sources.sh --local-data` for the extra sources where their downloads are available.
 
 - **CORE/ICORE** (`core-conferences.csv`, `core-journals.csv`) and **CCF** (`ccf-catalog.json`) publish their rankings online. The project's public list does not include extracts from either catalogue because redistribution permission was not established. [CORE portal](https://portal.core.edu.au/) · [CCF catalogue](https://www.ccf.org.cn/Academic_Evaluation/By_category/)
 - **SCImago** (`scimagojr 2025.csv`) provides a CSV export. Its legal notice requires prior written authorization for redistribution. [CSV instructions](https://www.scimagojr.com/help.php) · [Legal notice](https://www.scimagojr.com/legal-notice.php)

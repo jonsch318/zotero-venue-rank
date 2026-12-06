@@ -5,6 +5,7 @@ cd "$(dirname "$0")"
 
 VERSION=$(node -p "require('./addon/manifest.json').version")
 output_dir=build
+package_name=venue-ranking
 data_args=()
 
 check_release_data() {
@@ -19,11 +20,12 @@ case "${1:-}" in
     ;;
   --local-data)
     output_dir=build/local
+    package_name=venue-ranking-local
     data_args=(--local-data)
     ;;
   *) echo "Usage: $0 [--local-data|--check-release-data]" >&2; exit 1 ;;
 esac
-OUT="$output_dir/venue-ranking-${VERSION}.xpi"
+OUT="$output_dir/$package_name-${VERSION}.xpi"
 
 if [[ -n "${RELEASE_REPOSITORY_URL:-}" || -n "${RELEASE_TAG:-}" ]]; then
   if [[ "$output_dir" != build ]]; then
@@ -42,6 +44,11 @@ fi
 echo "==> checking manifest"
 node tools/check-manifest.js
 
+mkdir -p "$output_dir"
+stage=$(mktemp -d build/package.XXXXXX)
+trap 'rm -rf -- "$stage"' EXIT
+export VENUE_RANKING_DATA_FILE="$PWD/$stage/data/rankings.js"
+
 echo "==> compiling ranking data"
 node tools/build-data.js "${data_args[@]}"
 
@@ -52,21 +59,21 @@ echo "==> running plugin smoke tests"
 node tools/test-plugin.js | tail -3
 
 echo "==> packaging"
-mkdir -p "$output_dir"
-stage=$(mktemp -d build/package.XXXXXX)
-trap 'rm -rf -- "$stage"' EXIT
-mkdir "$stage/data"
 cp -R addon/content addon/locale "$stage/"
 cp addon/bootstrap.js addon/manifest.json addon/prefs.js addon/DATA-LICENSES.md LICENSE "$stage/"
-cp addon/data/rankings.js "$stage/data/"
 if [[ "$output_dir" == build ]]; then
-  node tools/release-data.js "$stage/data/rankings.js"
+  node tools/release-data.js "$VENUE_RANKING_DATA_FILE"
 fi
 
 node -e '
 const fs = require("fs");
 const filename = process.argv[1];
 const m = JSON.parse(fs.readFileSync(filename, "utf8"));
+if (process.argv[3] === "venue-ranking-local") {
+  m.name += " (Local Data)";
+  fs.writeFileSync(filename, JSON.stringify(m, null, "\t") + "\n");
+  process.exit(0);
+}
 const z = m.applications.zotero;
 let assetBase = new URL(".", z.update_url);
 if (process.env.RELEASE_REPOSITORY_URL) {
@@ -90,7 +97,7 @@ fs.writeFileSync(process.argv[2], JSON.stringify({
     }
   }
 }, null, 2) + "\n");
-' "$stage/manifest.json" "$output_dir/update.json"
+' "$stage/manifest.json" "$output_dir/update.json" "$package_name"
 
 rm -f "$OUT"
 ( cd "$stage" && zip -qr -X "../../$OUT" . -x '.*' -x '*/.*' )
